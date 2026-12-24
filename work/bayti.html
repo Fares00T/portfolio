@@ -12,11 +12,11 @@
 <script defer src="../assets/track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bayti, a real-estate marketplace, Fares Tinakiche</title>
-<meta name="description" content="Bayti: a real-estate marketplace for Algeria with verified agencies, listing moderation and a workspace for agency teams.">
+<title>Bayti, a property site where you know who is selling, Fares Tinakiche</title>
+<meta name="description" content="Bayti is a property marketplace for Algeria that I designed and built: verified agencies, reviewed listings and four roles, with a live demo.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Bayti, a real-estate marketplace, Fares Tinakiche">
-<meta property="og:description" content="Bayti: a real-estate marketplace for Algeria with verified agencies, listing moderation and a workspace for agency teams.">
+<meta property="og:title" content="Bayti, a property site where you know who is selling, Fares Tinakiche">
+<meta property="og:description" content="Bayti is a property marketplace for Algeria that I designed and built: verified agencies, reviewed listings and four roles, with a live demo.">
 <meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -28,69 +28,89 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body style="--tint:#fde4d5;--c:#f6874b">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav"><div class="wrap"><a class="brand" href="../index.html">Fares Tinakiche</a><ul><li class="l"><a href="../index.html#work">Work</a></li><li class="l"><a href="../index.html#about">About</a></li><li class="l"><a href="../index.html#cv">CV</a></li><li><a class="lang" href="../fr/work/bayti.html" hreflang="fr" lang="fr" title="Version française">FR</a></li><li><a class="btn" href="mailto:tinakiche.fa@gmail.com">Email me</a></li></ul></div></header>
 
-<main id="main">
-<article class="wrap narrow">
-  <a class="back" href="../index.html#work">&larr; All work</a>
-  <header class="cs-head cs-hero rv" style="--tint:#fde4d5;--c:#e8763a"><div>
-    <span class="label">Own product</span>
-    <h1>Bayti, a real-estate marketplace for Algeria</h1>
-    <p class="lede">Owners and agencies list homes, people search by region and budget, and a small team checks every agency and listing before it goes live.</p>
-  </div>
-    <img class="cs-scene" src="../assets/scene/bayti.webp" width="1200" height="960" alt="">
-    <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Project timeline">
-      <li style="--n:0"><span class="k">Before</span><b>Owners, agencies and reposted ads all looked the same</b></li>
-      <li style="--n:1"><span class="k">Needed</span><b>Knowing who is really behind a listing</b></li>
-      <li style="--n:2"><span class="k">Built</span><b>Verified agencies, reviewed listings, 4 roles</b></li>
-      <li style="--n:3" class="now"><span class="k">Now</span><b>Live demo, every role works</b></li>
-    </ol></div></div>
-  </header>
+<main id="main" class="wrap">
+<a class="back" href="../index.html#work">All work</a>
+<article>
+<header class="cs-hero"><div>
+<p class="where">My own product, 2026</p>
+<h1>Bayti, a property site where you know who is selling</h1>
+<p class="lede">I designed and built a property marketplace for Algeria where agencies prove they are licensed and every listing is checked before it appears.</p>
+</div><img src="../assets/scene/bayti.webp" width="1200" height="960" alt=""></header>
 
-  <dl class="meta rv">
-    <div><dt>My role</dt><dd>Product, data model, build</dd></div>
-    <div><dt>Stack</dt><dd>React, Node.js, MySQL</dd></div>
-    <div><dt>Users</dt><dd>4 roles</dd></div>
-    <div><dt>Status</dt><dd><a class="tag ok" style="text-decoration:none" href="https://bayti-real-estate-website-demo-iota.vercel.app/" target="_blank" rel="noopener">Live demo &#8599;</a></dd></div>
-  </dl>
+<section class="short"><div>
+<h2>The short version</h2>
+<p>On most classified sites, a family selling its flat, a licensed agency and someone copying old ads all look the same. The person looking for a home has to guess who to trust.</p>
+<p>Bayti makes that visible. I set the rules for who can post what, designed the four roles that make the rules work, and built the product. It’s a working demo without real users yet, so this page is about decisions, not results.</p>
+<div class="links"><a class="btn" href="https://bayti-real-estate-website-demo-iota.vercel.app/" target="_blank" rel="noopener">Open the live demo</a></div>
+<p class="cap">Switch between roles with the panel at the bottom left. Password: demo1234</p>
+</div><dl class="facts">
+<div><dt>My role</dt><dd>Everything: product, design, data model and code</dd></div>
+<div><dt>Built with</dt><dd>React, Node.js, MySQL</dd></div>
+<div><dt>Roles</dt><dd>Home seeker, private seller, agency, Bayti team</dd></div>
+<div><dt>Status</dt><dd>Live demo, no real users yet</dd></div>
+</dl></section>
 
-  <div class="tldr rv">
-    <div><h3>Problem</h3><p>On property sites, a private owner, a licensed agency and someone reposting ads all look the same.</p></div>
-    <div><h3>My role</h3><p>Designed the roles, permissions and data model, and built the product end to end.</p></div>
-    <div class="out"><h3>Outcome</h3><b>Live demo</b><p>Every role works. Switch between them with the panel at the bottom left. Password: demo1234</p></div>
-  </div>
+<div class="read">
+<nav class="toc" aria-label="Chapters"><ol><li><a href="#problem">The problem</a></li><li><a href="#roles">Four ways in</a></li><li><a href="#decisions">Three rules</a></li><li><a href="#mistake">A mistake I fixed</a></li><li><a href="#next">What I don’t know yet</a></li></ol></nav>
+<div>
+<section class="ch" id="problem">
+<h2>The same flat, three ads, three prices</h2>
+<p>Picture someone looking for a three-room flat in Algiers. They find one they like, then see it again with another phone number and a higher price, then a third time with older photos. Which one is real? Who actually has the keys?</p>
+<p>General classified sites let anyone post, which is why they have so many ads. It is also why three things go wrong:</p>
+<ul class="list">
+<li><strong>You can’t tell who is behind the ad:</strong> the owner, an agent, or someone reposting it.</li>
+<li><strong>The same home appears several times</strong>, often at different prices.</li>
+<li><strong>Anyone can call themselves an agency.</strong> Nothing on the page confirms a licence.</li>
+</ul>
+<p>So I set one goal: a home seeker should know who is behind a listing before they pick up the phone.</p>
+</section>
 
-  <div class="cs-body">
-    <h2 class="rv">Goal</h2>
-    <p class="rv">Build a property marketplace where a home seeker can tell who is behind a listing and trust that it is real.</p>
+<section class="ch" id="roles">
+<h2>One product, seen by four kinds of people</h2>
+<p>Trust can’t be added with a badge at the end. Each person needs different rights, and one person’s limit is another person’s protection. Choose a role to see its side.</p>
+<div class="fig"><div class="pick" data-label="Roles in Bayti">
+<section class="pane" data-tab="Home seeker"><h4>Looks for a home</h4><p>They search by region, type and budget, on a list and a map. A “Verified agency” mark tells them the licence was checked. They can ask a question or request a visit, and follow the answer in one place.</p><img src="../assets/search.jpg" width="1800" height="1125" loading="lazy" alt="Bayti search results as a list next to a map of Algeria, with verified agency marks on the listings"></section>
+<section class="pane" data-tab="Private seller"><h4>Sells or rents their own home</h4><p>They can have three active listings. At the limit, the page explains the two ways forward: archive a listing, or apply as an agency. A home that is sold or rented no longer counts.</p><img src="../assets/seller.jpg" width="1800" height="1125" loading="lazy" alt="Private seller account that has reached the limit of three listings"></section>
+<section class="pane" data-tab="Agency"><h4>Works as a team</h4><p>An owner, managers and agents share one workspace. Owners and managers see everything; agents see the listings and requests assigned to them. Visit requests arrive in one inbox and are never lost between colleagues.</p><img src="../assets/agency_inquiries.jpg" width="1800" height="1125" loading="lazy" alt="Agency inbox with visit requests to accept or decline"></section>
+<section class="pane" data-tab="Bayti team"><h4>Checks before anything is public</h4><p>The team reviews each agency’s licence and each new listing. When they refuse, they give a reason, so the person can fix the problem and send it again.</p><img src="../assets/admin_applications.jpg" width="1800" height="1125" loading="lazy" alt="Admin list of agency applications waiting for review"></section>
+</div></div>
+</section>
 
-    <h2 class="rv">What was wrong with existing sites</h2>
-    <p class="rv">On general classifieds sites, anyone can post a property. A buyer can't tell a real owner from an agent or from someone reposting old ads, the same home shows up several times at different prices, and nothing confirms that an "agency" is licensed.</p>
+<section class="ch" id="decisions">
+<h2>Three rules carry the whole idea</h2>
+<div class="dec"><h3>How many homes can one person list?</h3><div><p><strong>Three at a time.</strong> A family may sell a flat and rent out another. Someone with ten listings is working as an agent, whatever their profile says. The limit doesn’t punish them. It points them to the agency path, where their licence is checked.</p><p><strong>The cost</strong> An honest owner with four homes hits the limit too. Three is my guess, and I kept it as a setting rather than fixing it in the code, so it can change without a rebuild.</p></div></div>
+<div class="dec"><h3>What does “verified” mean?</h3><div><p><strong>A person checked a real state licence.</strong> Agencies send their licence and business registration, and someone reviews them. If the licence expires or is withdrawn, the badge disappears from every listing at once, because it is worked out live and never stored on the listing.</p><p><strong>The cost</strong> Reviews take staff time and make agencies wait. But a badge that anyone can get is worse than no badge.</p></div></div>
+<div class="dec"><h3>Publish first and clean up later, or check first?</h3><div><p><strong>Check first.</strong> A new listing stays hidden until the team approves it. A young site with 200 real homes is more useful than one with 2,000 doubtful ones.</p><p><strong>The cost</strong> Fewer listings, and sellers don’t see theirs straight away. I chose trust over volume, knowing volume is what usually makes a marketplace grow.</p></div></div>
+</section>
 
-    <h2 class="rv">One product, four ways in</h2>
-    <div class="shots rv">
-      <figure class="wide"><img src="../assets/search.jpg" width="1800" height="1125" loading="lazy" alt="Bayti search results with a map of Algeria"><figcaption>Home seekers search by region, type and budget, on a list and a map.</figcaption></figure>
-      <figure><img src="../assets/seller.jpg" width="1800" height="1125" loading="lazy" alt="Private seller account at the limit of three listings"><figcaption>Private sellers get three active listings, then a choice.</figcaption></figure>
-      <figure><img src="../assets/agency_inquiries.jpg" width="1800" height="1125" loading="lazy" alt="Agency inquiries inbox with visit requests"><figcaption>Agencies manage visit requests and assign agents.</figcaption></figure>
-      <figure class="wide"><img src="../assets/admin_applications.jpg" width="1800" height="1125" loading="lazy" alt="Admin review of agency applications"><figcaption>The Bayti team checks each agency's licence before it gets a verified badge.</figcaption></figure>
-    </div>
+<section class="ch" id="mistake">
+<h2>When an agent leaves, who keeps the listing?</h2>
+<p>In my first version, a listing belonged to the person who created it. That sounds natural until an agent leaves the agency. Their listings went with them, and so did their conversations with clients.</p>
+<p>I found this when I reviewed the whole product and asked “what happens if…” for each role. The answer was to separate two ideas I had treated as one:</p>
+<div class="fig"><div class="two">
+<div class="card"><h4>Who owns the listing</h4><p>The agency. This never changes just because someone leaves.</p></div>
+<div class="card"><h4>Who looks after it</h4><p>An agent. It can be passed to a colleague, and the open client requests go with it.</p></div>
+</div></div>
+<p style="margin-top:24px">Now, when an agent leaves, the work moves to someone else and the listing stays online. The client notices nothing. It is a small change on screen, but it decides whether an agency could trust the product with its business.</p>
+</section>
 
-    <h2 class="rv">Decisions and trade-offs</h2>
-    <ul class="decisions rv">
-      <li><b>Cap private sellers at three active listings</b><span>Someone with many listings is working as an agent. At the limit they can archive one or apply as an agency, where their licence gets checked.</span><span class="cost">A genuine owner with four properties hits the limit too. Three is enough for a family renting or selling a few homes, and low enough to catch people running an agency without a licence.</span></li>
-      <li><b>Verify agencies against their state licence</b><span>Agencies upload their licence number and business registration, and a person reviews them. The verified badge only means something if it points to a real licence.</span><span class="cost">Manual review slows agency sign-up and needs staff time that a growing marketplace has to pay for.</span></li>
-      <li><b>Review every listing before it is public</b><span>Duplicates, wrong prices and misleading photos hurt a young marketplace more than a small catalogue. New listings stay hidden until the team publishes them.</span><span class="cost">Fewer listings, and a delay before sellers see theirs live. I chose trust over volume.</span></li>
-      <li><b>Make it reviewable in thirty seconds</b><span>The demo ships with sample data and a role switcher, so anyone can try every role without registering.</span></li>
-    </ul>
-
-    <h2 class="rv">What I'd do differently</h2>
-    <p class="rv">I'd test the rules with real sellers and agents before building them. The three-listing cap and the review step are reasonable guesses, but guesses all the same.</p>
-    <p class="rv">With real users, the first things I'd measure are how long reviews take and how many sellers hit the listing cap.</p>
-
-    <a class="next-cs rv" href="false-declines.html"><div><span>Next case study</span><b>Reducing false payment declines</b></div><span aria-hidden="true">&rarr;</span></a>
-  </div>
+<section class="ch" id="next">
+<h2>What I would test before going further</h2>
+<p>These rules are reasoned, not proven. I built them before testing them with real sellers and agents, and I would do that in the other order next time. With the first real users, I would want answers to three questions:</p>
+<ul class="list">
+<li><strong>How long does a review take?</strong> If sellers wait days, they will post elsewhere and not come back.</li>
+<li><strong>Who hits the limit of three?</strong> If most are real owners, the number is wrong.</li>
+<li><strong>Do home seekers notice the badge?</strong> If they contact unverified sellers just as often, the main idea isn’t working.</li>
+</ul>
+<div class="links"><a class="btn" href="https://bayti-real-estate-website-demo-iota.vercel.app/" target="_blank" rel="noopener">Try it yourself</a></div>
+</section>
+<a class="next-cs" href="false-declines.html"><div><span>Next case study</span><b>Real customers, declined as fraud</b></div></a>
+</div>
+</div>
 </article>
 </main>
 

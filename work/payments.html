@@ -12,11 +12,11 @@
 <script defer src="../assets/track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Online payments at Okadoo, Fares Tinakiche</title>
-<meta name="description" content="How Okadoo moved B2B customers from cash on delivery to online payments: digital payments grew from 14% to 86% of order value.">
+<title>From cash at the door to paying online, Fares Tinakiche</title>
+<meta name="description" content="How I led the launch of online payments on Okadoo, a B2B marketplace in Algeria: digital payments went from 14% to 86% of order value.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Online payments at Okadoo, Fares Tinakiche">
-<meta property="og:description" content="How Okadoo moved B2B customers from cash on delivery to online payments: digital payments grew from 14% to 86% of order value.">
+<meta property="og:title" content="From cash at the door to paying online, Fares Tinakiche">
+<meta property="og:description" content="How I led the launch of online payments on Okadoo, a B2B marketplace in Algeria: digital payments went from 14% to 86% of order value.">
 <meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -28,83 +28,103 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body style="--tint:#fdf0cf;--c:#f2b630">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav"><div class="wrap"><a class="brand" href="../index.html">Fares Tinakiche</a><ul><li class="l"><a href="../index.html#work">Work</a></li><li class="l"><a href="../index.html#about">About</a></li><li class="l"><a href="../index.html#cv">CV</a></li><li><a class="lang" href="../fr/work/payments.html" hreflang="fr" lang="fr" title="Version française">FR</a></li><li><a class="btn" href="mailto:tinakiche.fa@gmail.com">Email me</a></li></ul></div></header>
 
-<main id="main">
-<article class="wrap narrow">
-  <a class="back" href="../index.html#work">&larr; All work</a>
-  <header class="cs-head cs-hero rv" style="--tint:#fdf0cf;--c:#f2b630"><div>
-    <span class="label">Okadoo, Maystro Delivery, 2026</span>
-    <h1>Getting a B2B marketplace to pay online</h1>
-    <p class="lede">Most of Okadoo's retailers paid cash on delivery. I led the launch of online payments, and digital payments now cover most of the order value.</p>
-  </div>
-    <img class="cs-scene" src="../assets/scene/payment.webp" width="1200" height="960" alt="">
-    <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Project timeline">
-      <li style="--n:0"><span class="k">Before</span><b>Retailers paid the driver cash on delivery</b></li>
-      <li style="--n:1"><span class="k">Needed</span><b>A way to pay that matches how businesses already pay</b></li>
-      <li style="--n:2"><span class="k">Built</span><b>Dahabia, CIB, bank transfer, cheque and a wallet</b></li>
-      <li style="--n:3" class="now"><span class="k">Now</span><b>Shipped: five ways to pay online</b></li>
-    </ol></div></div>
-  </header>
+<main id="main" class="wrap">
+<a class="back" href="../index.html#work">All work</a>
+<article>
+<header class="cs-hero"><div>
+<p class="where">Okadoo, by Maystro Delivery, 2026</p>
+<h1>From cash at the door to paying online</h1>
+<p class="lede">Retailers on Okadoo paid the driver in cash. I led the launch of five digital ways to pay, and they went from 14% to 86% of order value.</p>
+</div><img src="../assets/scene/payment.webp" width="1200" height="960" alt=""></header>
 
-  <dl class="meta rv">
-    <div><dt>My role</dt><dd>Product Manager</dd></div>
-    <div><dt>Team</dt><dd>6 engineers, 1 designer</dd></div>
-    <div><dt>Users</dt><dd>25,000+ registered retailers</dd></div>
-    <div><dt>Status</dt><dd><span class="tag ok">Shipped</span></dd></div>
-  </dl>
+<section class="short"><div>
+<h2>The short version</h2>
+<p>Okadoo is a B2B marketplace in Algeria. Shops and small businesses use it to buy stock from suppliers across the country, and cash on delivery was the normal way to pay.</p>
+<p>Adding a card button would not have been enough, because many businesses pay their suppliers by bank transfer or cheque. So we built around those habits: two card networks, bank transfer, cheque and a wallet. Cash stayed available.</p>
+</div><dl class="facts">
+<div><dt>My role</dt><dd>Product manager. I led discovery, the PRD, priorities and delivery</dd></div>
+<div><dt>Team</dt><dd>6 engineers, 1 designer</dd></div>
+<div><dt>Users</dt><dd>25,000+ registered retailers</dd></div>
+<div><dt>Status</dt><dd>Live</dd></div>
+</dl></section>
 
-  <div class="tldr rv">
-    <div><h3>Problem</h3><p>Customers paid the driver in cash on delivery, so every order depended on cash collection.</p></div>
-    <div><h3>My role</h3><p>Led the launch end to end: discovery, PRD, prioritisation and delivery with the team.</p></div>
-    <div class="out"><h3>Outcome</h3><b>14% to 86%</b><p>Share of order value paid digitally, March to August 2026 against September to November.</p></div>
-  </div>
+<div class="read">
+<nav class="toc" aria-label="Chapters"><ol><li><a href="#problem">The problem</a></li><li><a href="#insight">What retailers needed</a></li><li><a href="#how">How each method works</a></li><li><a href="#decisions">Four decisions</a></li><li><a href="#result">The result</a></li><li><a href="#learned">What I learned</a></li></ol></nav>
+<div>
+<section class="ch" id="problem">
+<h2>With cash, nobody is paid until the parcel is at the door</h2>
+<p>Cash on delivery looks simple. The retailer orders, waits, and hands the money to the driver. But it puts all the risk at the very end of the order.</p>
+<ul class="list">
+<li>If the retailer is out, or short of cash that day, the goods travel back unpaid.</li>
+<li>The driver has to collect the money, carry it and hand it over.</li>
+<li>The larger the order, the less practical it is to pay for it in notes.</li>
+</ul>
+<p>The last point matters most in B2B. A shop restocking its shelves spends far more per order than a person buying one item, so the orders that most need another way to pay are also the biggest ones.</p>
+</section>
 
-  <div class="cs-body">
-    <h2 class="rv">Context</h2>
-    <p class="rv">Okadoo is the B2B marketplace of Maystro Delivery, one of Algeria's largest last-mile delivery companies. Suppliers sell to retailers across the country, and cash on delivery was the default way to pay.</p>
+<section class="ch" id="insight">
+<h2>The question was never “card or cash”</h2>
+<p>It was tempting to see this as a cash habit we had to break. It wasn’t. Retailers were attached to the way their business already pays its suppliers, and that is different from one shop to the next.</p>
+<ul class="list">
+<li>Some have a <strong>Dahabia</strong> card, issued by Algérie Poste, the post office.</li>
+<li>Some have a <strong>CIB</strong> card, issued by their bank.</li>
+<li>Many pay larger orders by <strong>bank transfer</strong> or <strong>cheque</strong>, because that is what their accounts are built around.</li>
+</ul>
+<p>So I changed the goal. Instead of “launch card payment”, it became: <strong>give every retailer a digital way to pay that they already know.</strong></p>
+</section>
 
-    <h2 class="rv">Goal</h2>
-    <p class="rv">Move retailers from cash on delivery to paying online, without asking them to change how their business already pays.</p>
+<section class="ch" id="how">
+<h2>Each way to pay follows its own path</h2>
+<p>From the outside this is a list of buttons at checkout. Behind it, the methods behave very differently. A card is confirmed in seconds. A transfer has to be checked by a person. Choose one to see what happens.</p>
+<div class="fig"><h3>How does this retailer pay?</h3>
+<div class="pick" data-label="Ways to pay">
+<section class="pane" data-tab="Card"><h4>CIB or Dahabia card</h4><p>For retailers who want it done now. A card always pays the whole order.</p>
+<ol class="path"><li><b>The retailer picks “card” at checkout</b><span>Both Algerian card networks are accepted.</span></li><li><b>They pay the full amount</b><span>The bank answers straight away.</span></li><li class="done"><b>The order is paid</b><span>Nobody at Okadoo has to do anything. If the bank refuses, nothing is recorded as paid.</span></li></ol></section>
+<section class="pane" data-tab="Bank transfer"><h4>Bank transfer</h4><p>For larger orders, and for businesses that need a clear trail in their accounts.</p>
+<ol class="path"><li><b>The retailer gets a pro forma invoice</b><span>It shows the exact amount to transfer.</span></li><li><b>They make the transfer</b><span>The receipt is attached to the order.</span></li><li><b>The Okadoo team confirms the money has arrived</b><span>This is a manual check, so it is slower than a card.</span></li><li class="done"><b>The order goes to preparation</b><span>Some clients pay in two halves: one before preparation, one after delivery.</span></li></ol></section>
+<section class="pane" data-tab="Cheque"><h4>Cheque</h4><p>Still common between businesses, so leaving it out would have left those businesses out.</p>
+<ol class="path"><li><b>The retailer chooses “cheque”</b><span>They get the same pro forma, with the same amount.</span></li><li><b>The team receives it and records the proof</b><span>It follows the same screen and the same checks as a transfer.</span></li><li class="done"><b>Once confirmed, the order moves on</b><span>One process for the team, two methods for the retailer.</span></li></ol></section>
+<section class="pane" data-tab="Okadoo Wallet"><h4>Okadoo Wallet</h4><p>For retailers who order often and don’t want to pay from scratch each time.</p>
+<ol class="path"><li><b>The retailer tops up a balance</b><span>They do it by card, inside their account.</span></li><li><b>At checkout, the wallet shows what is left</b><span>If it doesn’t cover the order, the option is greyed out but the balance stays visible, so they can see how much is missing.</span></li><li class="done"><b>The order is paid at once</b><span>The payment appears in the wallet history.</span></li></ol></section>
+<section class="pane" data-tab="Cash"><h4>Cash on delivery</h4><p>We kept it. About half of all orders are still paid this way.</p>
+<ol class="path"><li><b>The retailer orders without paying</b><span>Nothing changes for them.</span></li><li class="done"><b>They pay the driver at the door</b><span>The money arrives last, which is the problem the other methods solve.</span></li></ol></section>
+</div></div>
+</section>
 
-    <h2 class="rv">What retailers needed</h2>
-    <p class="rv">Retailers were not attached to cash. They were attached to the way their business already pays suppliers. Some have a Dahabia card from Algérie Poste, some a CIB card from their bank, and many pay larger orders by bank transfer or cheque.</p>
-    <p class="rv">So the question was never "card or cash". It was how to give every retailer a digital way to pay that matches what they already do.</p>
+<section class="ch" id="decisions">
+<h2>Four decisions, and what each one cost</h2>
+<div class="dec"><h3>Cards only, or every way a business pays?</h3><div><p><strong>Every way.</strong> Cards are the easiest to build and confirm. But a card-only launch would have served the retailers who were already comfortable online and missed the ones placing larger orders by transfer.</p><p><strong>The cost</strong> Transfers and cheques can’t be confirmed instantly. Someone has to check them, so we also had to build the screen for that work.</p></div></div>
+<div class="dec"><h3>One card network, or both?</h3><div><p><strong>Both.</strong> Dahabia is tied to a post office account and CIB to a bank account. Supporting one would have turned away retailers for a reason they can’t control.</p><p><strong>The cost</strong> Two cards to test instead of one, and more cases to handle when something fails.</p></div></div>
+<div class="dec"><h3>Pay everything first, or in two halves?</h3><div><p><strong>Both plans exist for bank payments.</strong> Some clients pay 100% up front. Others pay half before the order is prepared and half after delivery, which spreads the risk between the two sides.</p><p><strong>The cost</strong> Two payments to follow for one order. It also makes refunds harder, which is <a href="billing.html#refunds">its own story in the billing case study</a>.</p></div></div>
+<div class="dec"><h3>Is a wallet worth it?</h3><div><p><strong>Yes, for repeat buyers.</strong> Topping up once and paying several orders from the balance removes the payment step from the next order.</p><p><strong>The cost</strong> Okadoo is now holding customers’ money, which means more care with refunds, history and accounting.</p></div></div>
+</section>
 
-    <h2 class="rv">What we shipped</h2>
-    <p class="rv">Five ways to pay, so customers can use the method they already trust.</p>
-    <div class="figure rv">
-      <div class="methods">
-        <div><b>Dahabia card</b><span>Algérie Poste's debit card</span></div>
-        <div><b>CIB card</b><span>Interbank bank card</span></div>
-        <div><b>Bank transfer</b><span>For larger orders</span></div>
-        <div><b>Cheque</b><span>Still common in B2B</span></div>
-        <div><b>Okadoo Wallet</b><span>A balance inside the app</span></div>
-      </div>
-    </div>
+<section class="ch" id="result">
+<h2>Most of the money is now digital. Half the orders are still cash.</h2>
+<p>I look at two numbers together, because each one alone tells only part of the story.</p>
+<div class="fig"><div class="vs">
+<div><h4>Share of order value paid digitally</h4><div class="bar"><span>Mar to Aug</span><i style="--w:14%"></i><b>14%</b></div><div class="bar on"><span>Sep to Nov</span><i style="--w:86%"></i><b>86%</b></div></div>
+<div><h4>Share of orders paid digitally</h4><div class="bar"><span>Mar to Aug</span><i style="--w:31%"></i><b>31%</b></div><div class="bar on"><span>Sep to Nov</span><i style="--w:51%"></i><b>51%</b></div></div>
+</div></div>
+<p class="cap">All figures are for 2026. “Digitally” means any method except cash on delivery.</p>
+<p style="margin-top:22px"><strong>By value</strong>, digital payment went from a small part to almost everything. <strong>By number of orders</strong>, it went from about a third to about half.</p>
+<p>Read together, they say that large orders moved and many small ones didn’t. That fits the idea we started from: the bigger the order, the more a business wants to pay the way it normally pays. It also means a few large orders can move the first number, so I would never show it without the second.</p>
+</section>
 
-    <h2 class="rv">Decisions and trade-offs</h2>
-    <ul class="decisions rv">
-      <li><b>Cover B2B habits, not only cards</b><span>Bank transfer and cheque sit next to card payments, because business customers pay that way.</span><span class="cost">Transfers and cheques can't be confirmed instantly like a card. We accepted that in exchange for reaching the customers who would never pay by card.</span></li>
-      <li><b>Support both Algerian card networks</b><span>Dahabia and CIB together reach customers whichever bank or post office account they use.</span><span class="cost">Two card integrations to build and test instead of one. Supporting only one would have left out a large share of retailers.</span></li>
-      <li><b>Add a wallet</b><span>The Okadoo Wallet keeps a balance in the app, so a retailer can pay for the next order in one tap.</span><span class="cost">Holding a balance for customers adds refund and reconciliation work.</span></li>
-    </ul>
-
-    <h2 class="rv">Result</h2>
-    <p class="rv">The share of order value paid digitally went from 14% (March to August 2026) to 86% (September to November 2026). By number of orders it went from 31% to 51%, so orders paid digitally are larger on average, and about half of all orders are still paid in cash.</p>
-
-    <h2 class="rv">What I'd do differently</h2>
-    <p class="rv">I'd set up tracking of the payment method on every order before launch, not after. With a clean baseline, it is easier to show which method moved retailers off cash and to decide what to improve next.</p>
-
-    <h2 class="rv">How the team delivered</h2>
-    <p class="rv">I run the team in Scrum with 6 engineers and a product designer. Restructuring sprint planning raised on-time task completion by 30%.</p>
-
-    <p class="note rv">Okadoo's screens and internal data are not public, so this case study uses no screenshots. I'm happy to walk through the details in an interview.</p>
-
-    <a class="next-cs rv" href="ai-import.html"><div><span>Next case study</span><b>AI catalogue import</b></div><span aria-hidden="true">&rarr;</span></a>
-  </div>
+<section class="ch" id="learned">
+<h2>What I would do differently</h2>
+<p><strong>Measure first.</strong> I would record the payment method cleanly on every order before launch, not after. With a proper starting point, it is easier to say which method moved retailers away from cash, and what to improve next.</p>
+<p><strong>Look at the orders that stayed in cash.</strong> They are the next question. Are they small, urgent, or placed by retailers without a card? Each answer leads to a different product.</p>
+<p><strong>On the team side</strong>, I restructured sprint planning during this work and tracked dependencies between tasks. We went from delivering about 50% of what we planned in a sprint to about 80%.</p>
+<p class="note">Okadoo’s screens and internal data are not public, so the figures here are drawn for this page. I’m happy to walk through the details in an interview.</p>
+</section>
+<a class="next-cs" href="ai-import.html"><div><span>Next case study</span><b>Turning a supplier’s catalogue into listings</b></div></a>
+</div>
+</div>
 </article>
 </main>
 

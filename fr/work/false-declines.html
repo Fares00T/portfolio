@@ -12,11 +12,11 @@
 <script defer src="../../assets/track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Réduire les faux refus de paiement, Fares Tinakiche</title>
-<meta name="description" content="Une étude de cas produit : une passerelle de paiement refuse de vrais clients depuis que le Hosted Checkout est devenu le choix par défaut. Comment j'en trouverais la cause, la corrigerais et prouverais que ça marche.">
+<title>De vrais clients, refusés comme des fraudeurs, Fares Tinakiche</title>
+<meta name="description" content="Un exercice de cas produit : une passerelle de paiement refuse de vrais clients après un changement de page de paiement. Comment je trouverais la cause, la corrigerais sans risque et prouverais que ça marche.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Réduire les faux refus de paiement, Fares Tinakiche">
-<meta property="og:description" content="Une étude de cas produit : une passerelle de paiement refuse de vrais clients depuis que le Hosted Checkout est devenu le choix par défaut. Comment j'en trouverais la cause, la corrigerais et prouverais que ça marche.">
+<meta property="og:title" content="De vrais clients, refusés comme des fraudeurs, Fares Tinakiche">
+<meta property="og:description" content="Un exercice de cas produit : une passerelle de paiement refuse de vrais clients après un changement de page de paiement. Comment je trouverais la cause, la corrigerais sans risque et prouverais que ça marche.">
 <meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
@@ -28,225 +28,121 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body style="--tint:#e6e0fd;--c:#8b6cf6">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="nav" id="nav"><div class="wrap"><a class="brand" href="../index.html">Fares Tinakiche</a><ul><li class="l"><a href="../index.html#work">Projets</a></li><li class="l"><a href="../index.html#about">Parcours</a></li><li class="l"><a href="../index.html#cv">CV</a></li><li><a class="lang" href="../../work/false-declines.html" hreflang="en" lang="en" title="English version">EN</a></li><li><a class="btn" href="mailto:tinakiche.fa@gmail.com">M'écrire</a></li></ul></div></header>
 
-<main id="main">
-<article class="wrap narrow">
-  <a class="back" href="../index.html#work">&larr; Tous les projets</a>
-  <header class="cs-head cs-hero rv" style="--tint:#e6e0fd;--c:#6a3df0"><div>
-    <span class="label">Étude de cas produit, 2026</span>
-    <h1>Réduire les faux refus de paiement</h1>
-    <p class="lede">Une passerelle de paiement s'est mise à refuser des clients qui n'avaient rien fait de mal. Comment j'en trouverais la cause, la corrigerais sans affaiblir la protection contre la fraude, et prouverais que ça marche.</p>
-  </div>
-    <img class="cs-scene" src="../../assets/scene/check.webp" width="1200" height="960" alt="">
-    <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Structure de l'étude de cas">
-      <li style="--n:0"><span class="k">Signal</span><b>Alertes de fraude en hausse depuis 6 semaines, la plupart légitimes</b></li>
-      <li style="--n:1"><span class="k">Cause</span><b>Le Hosted Checkout pousse les clients à réessayer comme des fraudeurs</b></li>
-      <li style="--n:2"><span class="k">Correction</span><b>Motifs clairs, tentatives encadrées, 3-D Secure au 3e essai</b></li>
-      <li style="--n:3" class="now"><span class="k">Preuve</span><b>Déploiement progressif de 5% à 100%, fraude stable</b></li>
-    </ol></div></div>
-  </header>
+<main id="main" class="wrap">
+<a class="back" href="../index.html#work">Tous les projets</a>
+<article>
+<header class="cs-hero"><div>
+<p class="where">Exercice de cas produit, 2026</p>
+<h1>De vrais clients, refusés comme des fraudeurs</h1>
+<p class="lede">Une passerelle de paiement se met à refuser des gens qui n’ont rien fait de mal. Voici comment je trouverais la cause, la corrigerais sans laisser entrer la fraude, et prouverais que ça marche.</p>
+</div><img src="../../assets/scene/check.webp" width="1200" height="960" alt=""></header>
 
-  <dl class="meta rv">
-    <div><dt>Mon rôle</dt><dd>Product Manager</dd></div>
-    <div><dt>Format</dt><dd>Brief écrit, présentation de 24 slides</dd></div>
-    <div><dt>Domaine</dt><dd>Paiement, fraude, checkout</dd></div>
-    <div><dt>Type</dt><dd><span class="tag ex">Étude de cas</span></dd></div>
-  </dl>
+<section class="short"><div>
+<h2>L’essentiel</h2>
+<p>Un <strong>faux refus</strong>, c’est quand une banque refuse le vrai propriétaire d’une carte parce que le paiement ressemble à une fraude. Dans ce cas, ils ont bondi il y a six semaines, juste quand une nouvelle page de paiement est devenue la page par défaut.</p>
+<p>On ne peut pas changer la façon dont les banques jugent un paiement. On peut changer ce que notre page leur envoie. Aujourd’hui, elle laisse les gens perdus, donc ils réessaient encore et encore, exactement comme un fraudeur. Ma réponse : corriger la nouvelle tentative, pas la banque.</p>
+</div><dl class="facts">
+<div><dt>Type</dt><dd>Un exercice à partir d’un brief écrit, pas un produit livré</dd></div>
+<div><dt>Mon rôle</dt><dd>Product manager</dd></div>
+<div><dt>Sujet</dt><dd>Paiement, fraude, checkout</dd></div>
+<div><dt>Présentation</dt><dd><a href="../../assets/Reducing_False_Payment_Declines.pdf" target="_blank" rel="noopener">24 slides, PDF en anglais</a></dd></div>
+</dl></section>
 
-  <div class="tldr rv">
-    <div><h3>Problème</h3><p>Depuis que le Hosted Checkout est le choix par défaut, les banques signalent beaucoup plus de paiements comme frauduleux. La plupart viennent de vrais clients.</p></div>
-    <div><h3>Mon approche</h3><p>Valider la cause d'abord, protéger tout de suite les marchands les plus touchés, puis corriger le parcours auquel les banques réagissent.</p></div>
-    <div class="out ex"><h3>Recommandation</h3><b>Corriger la nouvelle tentative, pas la banque</b><p>On ne peut pas changer la façon dont la banque évalue un paiement. On peut changer ce que notre checkout lui envoie.</p></div>
-  </div>
+<div class="read">
+<nav class="toc" aria-label="Chapitres"><ol><li><a href="#problem">Ce qui s’est passé</a></li><li><a href="#cause">Trouver la cause</a></li><li><a href="#fix">La solution</a></li><li><a href="#ship">Livrer sans risque</a></li><li><a href="#measure">Savoir si ça marche</a></li><li><a href="#decisions">Compromis</a></li></ol></nav>
+<div>
+<section class="ch" id="problem">
+<h2>Les alertes de fraude ont augmenté. La plupart n’étaient pas des fraudes.</h2>
+<p>Des boutiques utilisent la passerelle pour encaisser des cartes sur leur site. Depuis six semaines, le tableau de bord montre de plus en plus de paiements marqués comme fraude. En regardant de près, une grande partie sont des achats normaux.</p>
+<div class="fig"><div class="three">
+<div class="card"><h4>Les clients</h4><p>Ils sont refusés sans raison claire. Ils réessaient, ou s’en vont.</p></div>
+<div class="card"><h4>Les boutiques</h4><p>Elles perdent des ventes déjà gagnées et commencent à douter de la passerelle.</p></div>
+<div class="card"><h4>La passerelle</h4><p>Elle paraît plus risquée aux banques, qui lui font payer des frais plus élevés.</p></div>
+</div></div>
+<p style="margin-top:24px">Il y a une mauvaise réponse facile : relâcher les contrôles. J’ai donc écrit l’objectif avec ses deux moitiés. <strong>Moins de vrais clients refusés, et pas plus de vraie fraude.</strong></p>
+<h3>Une chose a changé au même moment</h3>
+<p>Il y a encore six semaines, chaque boutique avait sa propre page de paiement. Puis une page hébergée par la passerelle est devenue la page par défaut pour toutes. La passerelle contrôle donc maintenant ce que le client voit après un refus, et s’il le comprend.</p>
+</section>
 
-  <div class="cs-body">
-    <h2 class="rv">La situation</h2>
-    <p class="rv">Des marchands utilisent notre passerelle de paiement en ligne pour encaisser sur leur site. Depuis six semaines, le tableau de suivi montre une forte hausse des transactions classées comme frauduleuses. Les marchands et le support remontent la même chose sous deux angles : les clients n'arrivent pas à payer, et les marchands voient leur taux de conversion baisser et perdent des ventes.</p>
-    <div class="callout rv"><b>Premier constat</b><p>Une grande partie des transactions signalées comme frauduleuses ont ensuite été confirmées comme des achats légitimes.</p></div>
-    <p class="rv">Trois groupes en souffrent. Les clients sont refusés, puis réessaient ou abandonnent. Les marchands perdent des ventes et la confiance dans la passerelle. Et l'entreprise perd en conversion pendant que notre score de risque auprès des banques partenaires et nos frais de traitement augmentent. L'objectif n'est donc pas seulement d'avoir moins de refus : <strong>réduire les faux refus tout en gardant une protection forte contre la fraude.</strong></p>
+<section class="ch" id="cause">
+<h2>Le calendrier est un indice, pas une preuve</h2>
+<p>Il serait facile d’accuser la nouvelle page et de commencer à développer. Mais deux choses qui arrivent ensemble ne sont pas forcément liées. Je vois quatre explications possibles :</p>
+<div class="fig"><table class="tab"><thead><tr><th scope="col">Ce qui a pu se passer</th><th scope="col">Peut-on le vérifier ?</th></tr></thead><tbody>
+<tr><td>La nouvelle page a changé la réaction des gens après un refus</td><td>Oui, dans nos propres données. <strong style="color:var(--ink)">Je commence ici.</strong></td></tr>
+<tr><td>La nouvelle page envoie d’autres informations aux banques</td><td>Oui, en comparant ce qu’on envoie avant et après</td></tr>
+<tr><td>Les banques ont changé leurs règles</td><td>Seulement en leur demandant. On ne voit pas leurs systèmes</td></tr>
+<tr><td>Les clients ou les boutiques ne sont plus les mêmes</td><td>Oui, en séparant les chiffres par groupe</td></tr>
+</tbody></table></div>
+<p style="margin-top:24px">Je commence par la première pour deux raisons. Elle correspond à ce que disent les banques : elles se méfient de nombreux essais en peu de temps et de données de carte qui changent sans cesse. Et c’est celle que l’on peut à la fois vérifier et corriger nous-mêmes.</p>
+<h3>Comment une page fait passer une personne honnête pour un voleur</h3>
+<ul class="list">
+<li>Le message dit « paiement échoué » et rien d’autre. Le client devine et réessaie.</li>
+<li>Le formulaire se vide après un refus. Il ressaisit tout, et une petite différence ressemble à une nouvelle carte.</li>
+<li>On peut cliquer deux fois sur le bouton, ce qui envoie deux paiements.</li>
+<li>La page expire, et il faut tout recommencer.</li>
+</ul>
+<p>Ce sont des suspects, pas des conclusions. Avant de développer quoi que ce soit, je comparerais les six semaines avant et après, je suivrais le parcours après un refus, je chercherais les banques et les boutiques les plus touchées, et je parlerais à des clients qui ont abandonné.</p>
+<p><strong>Si les données n’accusent pas la page, je reviens aux trois autres explications.</strong></p>
+</section>
 
-    <h2 class="rv">Ce qui a changé</h2>
-    <p class="rv">Il y a six semaines, le Hosted Checkout est devenu le choix par défaut. Avant, les marchands construisaient leur propre checkout et appelaient notre API. Aujourd'hui, les clients paient sur une page que nous hébergeons.</p>
-    <div class="figure rv">
-      <div class="ba">
-        <div><h3>Avant</h3><ol class="fl"><li>Client</li><li>Checkout du marchand</li><li>API de la passerelle</li><li>Banque / système anti-fraude</li></ol></div>
-        <div class="now"><h3>Il y a 6 semaines</h3><ol class="fl"><li class="key">Client</li><li class="key">Notre Hosted Checkout</li><li class="key">Banque / système anti-fraude</li></ol></div>
-      </div>
-    </div>
-    <p class="caption rv">Nous contrôlons désormais l'expérience de paiement et le parcours de reprise. La banque garde la décision de fraude.</p>
+<section class="ch" id="fix">
+<h2>Aider les gens à réussir avant que la banque ne s’inquiète</h2>
+<p>Comparez le même client, avec la même carte et le même premier refus, sur les deux versions de la page.</p>
+<div class="fig"><div class="pick" data-label="Avant et après la correction">
+<section class="pane" data-tab="La page aujourd’hui"><h4>La confusion crée plus d’essais</h4>
+<ol class="path"><li><b>Le paiement est refusé</b><span>Le client ne sait pas pourquoi.</span></li><li><b>Il réessaie aussitôt</b><span>Même carte, même résultat.</span></li><li><b>Il ressaisit la carte, ou en prend une autre</b><span>Pour la banque, les données de carte changent sans cesse.</span></li><li class="stop"><b>La banque reconnaît un schéma connu</b><span>Beaucoup d’essais et des cartes qui changent. Elle bloque un vrai client.</span></li></ol></section>
+<section class="pane" data-tab="La page corrigée"><h4>Chaque refus propose une suite</h4>
+<ol class="path"><li><b>Le paiement est refusé, avec une raison</b><span>« Solde insuffisant. Essayez une autre carte ou un autre moyen de paiement. » Le formulaire garde ce qui a été saisi.</span></li><li><b>Si le client change de carte, on la lui montre d’abord</b><span>Un coup d’œil au numéro arrête les fautes de frappe avant qu’elles n’atteignent la banque.</span></li><li><b>Après le troisième échec, la banque demande une confirmation</b><span>C’est 3-D Secure : un code ou une validation dans l’application de la banque, pour prouver que c’est bien lui.</span></li><li class="done"><b>Il paie, ou reçoit une autre solution</b><span>Si cela échoue encore, une courte pause évite que d’autres essais aggravent la situation.</span></li></ol></section>
+</div></div>
+<p style="margin-top:24px">Une autre correction est invisible : un double clic compte pour un seul paiement. Elle ne demande rien aux banques ni aux boutiques. Si je ne pouvais livrer qu’une chose cette semaine, ce serait celle-là.</p>
+<h3>Pourquoi attendre le troisième essai ?</h3>
+<p>Demander une confirmation à tout le monde serait plus sûr sur le papier, mais chaque étape en plus fait perdre des clients honnêtes. La plupart paient du premier coup et ne devraient jamais la voir. Au troisième échec, la personne va probablement vers un refus de toute façon : l’étape ne peut qu’aider.</p>
+<p>Le chiffre lui-même est mon hypothèse. Les banques disent « trop d’essais » sans dire combien. J’ai pris quatre essais en cinq à dix minutes comme ligne de danger, et j’agis juste avant. Ce serait un réglage, facile à corriger quand on en saura plus.</p>
+</section>
 
-    <h2 class="rv">Ce que disent vraiment les faits</h2>
-    <ul class="rv">
-      <li>La classification de la fraude est faite par les systèmes des banques partenaires, pas par nous.</li>
-      <li>Les banques considèrent plusieurs tentatives de paiement rapprochées comme suspectes.</li>
-      <li>Les banques considèrent les changements répétés de carte dans une même session comme suspects.</li>
-      <li>Le Hosted Checkout est devenu le choix par défaut au moment où le problème est apparu.</li>
-    </ul>
-    <div class="callout warn rv"><b>Corrélation &ne; causalité</b><p>Le calendrier pointe vers le Hosted Checkout, mais le calendrier seul ne prouve rien. Je validerais ce lien avant de m'engager sur une solution.</p></div>
+<section class="ch" id="ship">
+<h2>Limiter les dégâts maintenant, corriger la cause en parallèle</h2>
+<p>Trouver la cause et développer la solution prend des semaines. Or des clients sont refusés aujourd’hui. J’avancerais donc sur deux voies.</p>
+<div class="fig"><div class="two">
+<div class="card"><h4>Cette semaine</h4><p>Remettre les boutiques les plus touchées sur leur ancienne page. Seulement elles : changer tout le monde dérangerait celles qui vont bien et cacherait le problème à étudier.</p></div>
+<div class="card"><h4>Les semaines suivantes</h4><p>Vérifier la cause, développer la solution, puis la tester face à la page actuelle avec de vrais clients. Si elle marche, les boutiques reviennent.</p></div>
+</div></div>
+<p style="margin-top:24px">La solution toucherait d’abord 5 % des paiements, puis 25 %, 50 % et 100 %. Chaque palier attend que les chiffres tiennent. Si la fraude ou les erreurs montent, on s’arrête là.</p>
+</section>
 
-    <h2 class="rv">Quatre explications, une à creuser d'abord</h2>
-    <p class="rv">Je les ai classées selon deux critères : à quel point le cas les appuie, et à quel point elles dépendent de nous.</p>
-    <ul class="hyp rv">
-      <li class="lead"><span class="l">A</span><div><b>Notre checkout a changé la façon de payer<span class="chase">À creuser d'abord</span></b><span>Il a été mis en ligne quand le problème a commencé, et le comportement qu'il provoque est exactement ce que les banques sanctionnent.</span></div></li>
-      <li><span class="l">B</span><div><b>Les informations envoyées à la banque ont changé</b><span>La page hébergée envoie peut-être d'autres données d'appareil, d'adresse ou de marchand. Les banques notent sur ces données.</span></div></li>
-      <li><span class="l">C</span><div><b>La banque a changé ses règles</b><span>Possible, mais nous ne voyons pas leur modèle. Il faudrait leur demander.</span></div></li>
-      <li><span class="l">D</span><div><b>D'autres clients ou d'autres marchands</b><span>Possible, et peu coûteux à vérifier : découper les données et voir si le problème se concentre dans un groupe.</span></div></li>
-    </ul>
-    <p class="rv">Dans l'hypothèse A, quatre éléments du parcours peuvent chacun provoquer l'un des deux comportements que les banques sanctionnent, plus de tentatives sur une courte durée ou des changements de carte dans une même session :</p>
-    <ul class="rv">
-      <li>Le message d'erreur ne dit pas ce qui s'est passé, alors le client devine et réessaie.</li>
-      <li>Le formulaire se vide après un refus, alors il ressaisit tout, ce que la banque lit comme un changement de carte.</li>
-      <li>Rien n'empêche un double-clic, alors un clic peut envoyer deux tentatives.</li>
-      <li>La session expire pendant le paiement, alors il recommence depuis le début.</li>
-    </ul>
-    <p class="rv">Ce sont des pistes, pas des conclusions. Je vérifierais chacune dans le parcours pendant la validation.</p>
+<section class="ch" id="measure">
+<h2>Le chiffre le plus important arrive en dernier</h2>
+<p>Un refus n’est « faux » qu’une fois certain que le client était honnête, et cela peut prendre des semaines. Je lirais donc les chiffres dans l’ordre où ils deviennent fiables.</p>
+<div class="fig"><table class="tab"><thead><tr><th scope="col">Quand</th><th scope="col">La question</th><th scope="col">Ce que je regarde</th></tr></thead><tbody>
+<tr><td>Premier jour</td><td>A-t-on cassé quelque chose ?</td><td>Erreurs de paiement, alertes de fraude, paiements réussis</td></tr>
+<tr><td>Première semaine</td><td>Les gens réagissent-ils autrement ?</td><td>Essais par client, fréquence des changements de carte</td></tr>
+<tr><td>Deux à quatre semaines</td><td>Les banques répondent-elles autrement ?</td><td>Faux refus et fraude confirmée, banque par banque</td></tr>
+<tr><td>Chaque trimestre</td><td>Est-ce que ça a payé ?</td><td>Notre score de risque auprès des banques et leurs frais</td></tr>
+</tbody></table></div>
+<p style="margin-top:24px">La deuxième ligne est mon alerte précoce. Si les gens réessaient toujours autant après 48 heures, je n’attends pas un mois le chiffre final. La solution ne fait pas son travail.</p>
+<p>Je ne regarderais jamais seulement la moyenne non plus. Les faux refus peuvent baisser au total alors qu’une banque empire, et cette banque mérite sa propre enquête.</p>
+<details><summary>Et si rien ne s’améliore ?</summary><div><p>Je vérifierais quatre choses, en commençant par la moins coûteuse :</p><ul class="list"><li><strong>Compte-t-on correctement ?</strong> C’est peut-être un problème de mesure.</li><li><strong>Les essais ont-ils baissé ?</strong> Sinon, la solution a échoué.</li><li><strong>Moins d’essais, mais autant de refus ?</strong> Alors je me suis trompé de cause, ou les banques voient quelque chose qui nous échappe.</li><li><strong>Puis décider :</strong> améliorer, revenir en arrière, ou reprendre les autres explications.</li></ul></div></details>
+<details><summary>Et après le lancement ?</summary><ul class="list"><li>Partager les résultats avec les boutiques et les équipes, y compris ce qui n’a pas progressé.</li><li>Présenter les meilleurs chiffres aux banques et leur demander de revoir notre score de risque et nos frais.</li><li>Supprimer le retour temporaire à l’ancienne page, pour qu’il ne devienne pas permanent.</li><li>Changer la façon de lancer une option par défaut. Tout est parti d’une option lancée sans test.</li></ul></details>
+</section>
 
-    <h2 class="rv">Avant de construire : valider la cause</h2>
-    <div class="figure rv">
-      <div class="steps s4" style="margin:0">
-        <div><span class="n">01</span><b>Avant et après le Hosted Checkout</b><span>Les 6 semaines précédentes face aux 6 dernières : taux de paiements réussis, taux de faux refus, taux de nouvelles tentatives, taux de changement de carte et tentatives par session.</span></div>
-        <div><span class="n">02</span><b>Cartographier le parcours de paiement</b><span>Compter la séquence tentative, refus, nouvelle tentative, changement de carte, nouvelle tentative, refus, abandon, dans le checkout marchand et dans le Hosted Checkout. A-t-elle augmenté ?</span></div>
-        <div><span class="n">03</span><b>Segmenter les données</b><span>Trouver où le problème se concentre.</span><span class="pills"><i>Banque</i><i>Marchand</i><i>Moyen de paiement</i><i>Pays</i><i>Appareil</i><i>Type de carte</i></span></div>
-        <div><span class="n">04</span><b>Parler aux gens</b><span>Clients et marchands sur les raisons des nouvelles tentatives. L'équipe Data sur la bonne mesure des faux refus. Les banques partenaires sur le nombre de tentatives qu'elles tolèrent.</span></div>
-      </div>
-    </div>
-    <div class="callout rv"><b>Décision de validation</b><p>Si les données, le comportement des utilisateurs et les retours des parties prenantes pointent tous vers le Hosted Checkout et les tentatives répétées, on lance la correction du parcours. Sinon, on revient aux hypothèses B, C et D.</p></div>
-
-    <h2 class="rv">Mes hypothèses de travail</h2>
-    <div class="figure rv">
-      <div class="assume">
-        <div style="--bc:var(--ink)"><h3>Ce que l'on sait</h3><p>Les banques disent que trop de tentatives en peu de temps paraît suspect. Elles ne disent pas combien.</p></div>
-        <div style="--bc:#d6293e"><h3>Ce que je suppose</h3><p class="big">4 tentatives en 5 à 10 minutes</p><p class="red">Mon chiffre, pas le leur. C'est la première chose que je vérifierais dans nos données et avec les banques.</p></div>
-        <div style="--bc:#6a3df0"><h3>Ce que l'on fait</h3><p>Ralentir le client dès la <strong>3e</strong> tentative, avant d'atteindre la limite. Le livrer comme une règle configurable, pas comme un chiffre codé en dur.</p></div>
-      </div>
-    </div>
-    <p class="rv">Je suppose aussi que le Hosted Checkout n'affiche aujourd'hui aucun motif de refus clair et ne déclenche pas de 3-D Secure lors d'une nouvelle tentative. La validation le confirme en une journée. S'il fait déjà l'un des deux, cette partie de la correction tombe et ce sont les règles de nouvelle tentative qui font le travail.</p>
-
-    <h2 class="rv">Le parcours de reprise, avant et après</h2>
-    <div class="figure rv">
-      <div class="ba">
-        <div class="was"><h3>Expérience actuelle</h3><ol class="fl">
-          <li class="bad">Paiement refusé</li>
-          <li>Le client ne sait pas ce qui s'est passé</li>
-          <li>Nouvelle tentative</li>
-          <li>Changement de carte</li>
-          <li>Nouvelle tentative</li>
-          <li class="bad">Tentatives répétées + changements de carte</li>
-          <li class="bad">Faux refus probable</li>
-        </ol></div>
-        <div class="now"><h3>Expérience proposée</h3><ol class="fl">
-          <li>Paiement refusé</li>
-          <li class="key">Motif clair + meilleure action suivante<small>Réessayer, ou utiliser une autre carte</small></li>
-          <li class="key">Nouvelle carte ? La vérifier d'abord<small>avant de soumettre à nouveau</small></li>
-          <li>Toujours en échec après la 3e tentative</li>
-          <li class="key">La tentative suivante demande un 3-D Secure<small>la banque demande au client de confirmer son identité</small></li>
-          <li class="split"><span class="win">Accepté<small>le paiement passe</small></span><span>Toujours refusé<small>pause, ou autre moyen</small></span><span>Non pris en charge<small>pause, ou autre moyen</small></span></li>
-        </ol></div>
-      </div>
-    </div>
-
-    <h2 class="rv">Ce qui change dans le produit</h2>
-    <div class="figure rv">
-      <table class="cmp">
-        <thead><tr><th scope="col">Problème</th><th scope="col">Réponse produit</th></tr></thead>
-        <tbody>
-          <tr><td>Les clients ne comprennent pas pourquoi le paiement a échoué</td><td>Motif clair + meilleure action suivante</td></tr>
-          <tr><td>Les clients changent de carte encore et encore</td><td>Leur demander de vérifier la nouvelle carte avant de soumettre à nouveau</td></tr>
-          <tr><td>Un clic peut envoyer deux tentatives</td><td>Un clic, un paiement. Un double-clic ou un rechargement n'atteint jamais la banque deux fois</td></tr>
-          <tr><td>Les clients réessaient très vite</td><td>Demander un 3-D Secure lors de la nouvelle tentative, pas à la première</td></tr>
-          <tr><td>Le paiement est refusé même après vérification</td><td>Courte pause, pour arrêter d'ajouter des tentatives suspectes</td></tr>
-          <tr><td>Un client légitime veut toujours payer</td><td>Proposer un autre moyen de paiement, en gardant la session de checkout</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h2 class="rv">Limiter les dégâts maintenant, corriger la cause en parallèle</h2>
-    <p class="rv">Des clients échouent aujourd'hui, donc la mesure d'urgence n'attend pas la validation.</p>
-    <div class="figure rv">
-      <div class="tracks">
-        <div class="t1"><h3>Axe 1 &middot; Limiter les dégâts</h3><p>Renvoyer les marchands et clients les plus touchés vers l'API Checkout<small>Le tableau de suivi montre déjà où se concentrent les refus. Ce repli est retiré dès que la correction est en ligne.</small></p></div>
-        <div class="t2"><h3>Axe 2 &middot; Corriger la cause</h3><ol class="phases">
-          <li>Valider<small>Est-ce vraiment notre checkout ?</small></li>
-          <li>Corriger le Hosted Checkout<small>Motifs, vérifications, parcours de reprise</small></li>
-          <li>Expérimenter<small>Version améliorée contre l'actuelle</small></li>
-          <li>Généraliser<small>De 5% à 100%, par étapes</small></li>
-        </ol></div>
-        <div class="t3"><h3>Déploiement</h3>
-          <div class="rollout" aria-label="Étapes de déploiement : 5%, 25%, 50%, 100% du trafic"><div style="--h:12%">5%</div><div style="--h:32%">25%</div><div style="--h:55%">50%</div><div style="--h:100%">100%</div></div>
-          <div class="rollout-k"><span>repérer ce qui casse</span><span>suivi</span><span>suivi</span><span>seulement si les chiffres tiennent</span></div>
-        </div>
-      </div>
-    </div>
-
-    <h2 class="rv">Comment savoir si ça a marché</h2>
-    <p class="rv">Deux chiffres à faire bouger, deux qui ne doivent pas se dégrader, deux qui donnent un signal rapide, et deux qui évoluent au rythme des banques.</p>
-    <div class="figure rv">
-      <div class="metrics">
-        <div style="--bc:#6a3df0"><h3>À faire bouger</h3><b>Taux de faux refus &darr;</b><span>Moins de vrais clients refusés</span><b>Taux de paiements réussis &uarr;</b><span>Plus de paiements légitimes acceptés</span></div>
-        <div style="--bc:#d6293e"><h3>Ne doit pas se dégrader</h3><b>Fraude réelle &harr; / &darr;</b><span>On détecte toujours la vraie fraude</span><b>Erreurs de paiement &harr; / &darr;</b><span>Rien de cassé techniquement</span></div>
-        <div style="--bc:var(--ink)"><h3>Signal rapide</h3><b>Tentatives par session &darr;</b><span>Le comportement que les banques sanctionnent</span><b>Taux de changement de carte &darr;</b><span>Le second signal surveillé</span></div>
-        <div style="--bc:var(--muted)"><h3>Business</h3><b>Frais de traitement &darr;</b><span>Le vrai gain, au rythme des banques</span><b>Score de risque &darr;</b><span>Revu chaque trimestre avec les Partenariats</span></div>
-      </div>
-    </div>
-    <div class="callout rv"><b>Mon signal précoce</b><p>Si les tentatives par session n'ont pas bougé en 48 heures, je n'attends pas le taux de faux refus. La correction ne fait pas son travail.</p></div>
-
-    <h2 class="rv">Décisions et compromis</h2>
-    <ul class="decisions rv">
-      <li><b>Un parcours équilibré, ni limites strictes ni tentatives illimitées</b><span>Des limites strictes empêchent les clients légitimes de s'en sortir. Des tentatives illimitées envoient plus de signaux suspects à la banque. Des tentatives encadrées avec des consignes claires se situent entre les deux.</span><span class="cost">Vérification et pause sont des frictions, et la friction coûte de la conversion. On ne l'accepte que pour les sessions déjà en route vers un refus. Une courte attente vaut mieux qu'un refus net.</span></li>
-      <li><b>3-D Secure seulement à partir de la 3e tentative</b><span>Demander à la banque de confirmer le client offre une issue à un vrai client.</span><span class="cost">Certains clients abandonnent au moment du défi, certaines banques ne le prennent pas en charge, et le réussir n'annule pas la décision de fraude de la banque. Il se déclenche donc tard, on mesure combien le terminent, et je le testerais d'abord avec les banques partenaires.</span></li>
-      <li><b>Renvoyer tout de suite les marchands les plus touchés vers l'API Checkout</b><span>Cela protège leur conversion pendant que la vraie correction se construit.</span><span class="cost">Faire migrer des marchands deux fois est perturbant. On ne le fait que pendant la construction, et on retire le repli le jour où la correction est en ligne.</span></li>
-      <li><b>Accepter que la banque garde la décision</b><span>On peut corriger notre checkout et la banque peut quand même refuser.</span><span class="cost">Une partie du résultat ne dépend pas de nous. C'est pourquoi les premiers indicateurs sont des comportements que l'on maîtrise.</span></li>
-    </ul>
-
-    <h2 class="rv">Ce que je surveille après le lancement, et quand</h2>
-    <div class="figure rv">
-      <div class="steps" style="margin:0">
-        <div><span class="n">24 premières heures</span><b>Quelque chose est-il cassé ?</b><span>Erreurs de paiement, alertes de fraude, taux de paiements réussis. Si l'un dérape, j'arrête le déploiement le jour même.</span></div>
-        <div><span class="n">7 premiers jours</span><b>Le comportement a-t-il changé ?</b><span>Tentatives par session et taux de changement de carte. Une semaine suffit pour voir bouger les nouvelles tentatives.</span></div>
-        <div><span class="n">14 à 30 jours</span><b>Les banques ont-elles changé leur réponse ?</b><span>Taux de faux refus et fraude réelle, découpés par banque, marchand, pays et moyen de paiement. Les rétrofacturations arrivent tard, il faut donc des semaines.</span></div>
-      </div>
-    </div>
-    <div class="figure rv">
-      <p style="margin:0 0 14px;font-size:14.5px;color:var(--ink)"><strong>Évolution du taux de faux refus par banque partenaire</strong> <span class="muted">(exemple)</span></p>
-      <div class="bars">
-        <span>Global</span><div class="track"><span class="bar neg" style="--w:20%"></span><span class="v" style="--w:20%">-12%</span></div>
-        <span>Banque A</span><div class="track"><span class="bar neg" style="--w:40%"></span><span class="v" style="--w:40%">-24%</span></div>
-        <span>Banque B</span><div class="track"><span class="bar zero"></span><span class="v">0%, inchangé</span></div>
-        <span>Banque C</span><div class="track"><span class="bar pos" style="--w:13%"></span><span class="v" style="--w:13%">+8%, à analyser</span></div>
-      </div>
-      <div class="bars-k"><span>&larr; moins de faux refus</span><span>plus &rarr;</span></div>
-    </div>
-    <p class="caption rv">Une baisse globale peut cacher une banque qui se dégrade. La banque C fait l'objet d'une analyse à part.</p>
-
-    <h2 class="rv">Si les résultats ne s'améliorent pas</h2>
-    <p class="rv">Vérifier dans cet ordre, pour que les contrôles les moins coûteux passent en premier :</p>
-    <ol class="order rv">
-      <li><div><b>Les chiffres sont-ils justes ?</b><span>Compte-t-on les faux refus de la même façon qu'avant ?</span></div></li>
-      <li><div><b>Le comportement a-t-il changé ?</b><span>Si les nouvelles tentatives et les changements de carte n'ont pas baissé, la correction ne marche pas encore.</span></div></li>
-      <li><div><b>Qu'a fait la banque ?</b><span>Les tentatives peuvent baisser alors que les refus restent stables. Cet écart vient de la banque.</span></div></li>
-      <li><div><b>Puis décider</b><span>Continuer à corriger le parcours, revenir en arrière, ou retourner aux autres explications.</span></div></li>
-    </ol>
-
-    <h2 class="rv">Ce dont je reste responsable après la mise en ligne</h2>
-    <ul class="rv">
-      <li><strong>Partager les résultats</strong> avec les marchands, le Risque, la Data et la direction, y compris ce qui ne s'est pas amélioré.</li>
-      <li><strong>Retourner voir les banques</strong> avec de meilleurs chiffres de faux refus, et leur demander de revoir notre score de risque et nos frais.</li>
-      <li><strong>Retirer la solution de contournement :</strong> supprimer le repli vers l'API Checkout et les flags temporaires pour qu'ils ne deviennent pas permanents.</li>
-      <li><strong>Changer notre façon de livrer un choix par défaut.</strong> Tout est parti d'un choix par défaut mis en ligne sans test. Le prochain en aura un.</li>
-    </ul>
-
-    <p class="note rv">Il s'agit d'une étude de cas produit répondant à un brief écrit sur une passerelle de paiement fictive. Elle n'utilise aucune donnée réelle d'entreprise, et le graphique par banque est un exemple.</p>
-    <a class="deck-link rv" href="../../assets/Reducing_False_Payment_Declines.pdf" target="_blank" rel="noopener"><div><b>Voir la présentation complète</b><span>24 slides, PDF en anglais</span></div><span class="go">Ouvrir le PDF &#8599;</span></a>
-
-    <a class="next-cs rv" href="payments.html"><div><span>Étude de cas suivante</span><b>Paiement en ligne chez Okadoo</b></div><span aria-hidden="true">&rarr;</span></a>
-  </div>
+<section class="ch" id="decisions">
+<h2>Ce à quoi ce plan renonce</h2>
+<div class="dec"><h3>Limiter les essais, ou les laisser libres ?</h3><div><p><strong>Entre les deux.</strong> Une limite stricte bloque des gens honnêtes qui ont mal tapé. Sans limite, on envoie aux banques encore plus de ce qui les inquiète. Des essais guidés donnent une seconde chance sans ressembler à une attaque.</p><p><strong>Le prix à payer</strong> Un peu de gêne pour ceux qui ont déjà échoué plusieurs fois.</p></div></div>
+<div class="dec"><h3>Et si une banque n’accepte pas 3-D Secure ?</h3><div><p><strong>Sauter cette étape.</strong> Proposer un autre moyen de paiement à la place. Même quand elle marche, la banque peut encore dire non : je la testerais donc avec des banques partenaires avant de compter dessus.</p><p><strong>Le prix à payer</strong> Une partie du résultat reste hors de notre contrôle. C’est pour cela que mes premiers chiffres portent sur le comportement, que nous contrôlons.</p></div></div>
+<p class="note">Cet exercice répond à un brief écrit sur une passerelle de paiement fictive. Il n’utilise aucune donnée réelle d’entreprise.</p>
+<div class="links"><a class="btn btn-light" href="../../assets/Reducing_False_Payment_Declines.pdf" target="_blank" rel="noopener">Lire la présentation (24 slides, PDF en anglais)</a></div>
+</section>
+<a class="next-cs" href="payments.html"><div><span>Étude de cas suivante</span><b>Des espèces à la livraison au paiement en ligne</b></div></a>
+</div>
+</div>
 </article>
 </main>
 
-<footer class="foot"><div class="wrap"><div><h2>Vous recrutez un Product Manager ? Parlons-en.</h2><a class="mail" href="mailto:tinakiche.fa@gmail.com">tinakiche.fa@gmail.com</a></div><div class="actions"><a class="btn btn-light" href="https://www.linkedin.com/in/fares-tinakiche" target="_blank" rel="noopener">LinkedIn &#8599;</a><a class="btn btn-light" href="../../assets/Fares_Tinakiche_CV_FR.pdf" download>Télécharger le CV</a></div><small>Fares Tinakiche, Alger, 2026</small></div></footer>
+<footer class="foot"><div class="wrap"><div><h2>Vous recrutez un Product Manager&nbsp;? Parlons-en.</h2><a class="mail" href="mailto:tinakiche.fa@gmail.com">tinakiche.fa@gmail.com</a></div><div class="actions"><a class="btn btn-light" href="https://www.linkedin.com/in/fares-tinakiche" target="_blank" rel="noopener">LinkedIn &#8599;</a><a class="btn btn-light" href="../../assets/Fares_Tinakiche_CV_FR.pdf" download>Télécharger le CV</a></div><small>Fares Tinakiche, Alger, 2026</small></div></footer>
 <script src="../../assets/site.js"></script>
 </body>
 </html>
