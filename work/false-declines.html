@@ -14,10 +14,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reducing false payment declines, Fares Tinakiche</title>
 <meta name="description" content="A product case exercise: a payment gateway started declining legitimate customers after Hosted Checkout became the default. How I would find the cause, fix it and prove it worked.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111317'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' text-anchor='middle' fill='white'%3EFT%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reducing false payment declines, Fares Tinakiche">
+<meta property="og:description" content="A product case exercise: a payment gateway started declining legitimate customers after Hosted Checkout became the default. How I would find the cause, fix it and prove it worked.">
+<meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600..800&family=Funnel+Sans:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
   <!-- Vercel Web Analytics (private dashboard in the Vercel project) -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -30,11 +35,12 @@
 <main id="main">
 <article class="wrap narrow">
   <a class="back" href="../index.html#work">&larr; All work</a>
-  <header class="cs-head cs-hero rv" style="--tint:#efeafd;--c:#6a3df0"><div>
+  <header class="cs-head cs-hero rv" style="--tint:#e6e0fd;--c:#6a3df0"><div>
     <span class="label">Product case exercise, 2026</span>
     <h1>Reducing false payment declines</h1>
     <p class="lede">A payment gateway started declining customers who had done nothing wrong. How I would find the cause, fix it without weakening fraud protection, and prove it worked.</p>
   </div>
+    <img class="cs-scene" src="../assets/scene/check.webp" width="1200" height="960" alt="">
     <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="How the case is structured">
       <li style="--n:0"><span class="k">Signal</span><b>Fraud flags up for 6 weeks, most of them legitimate</b></li>
       <li style="--n:1"><span class="k">Cause</span><b>Hosted Checkout makes customers retry like fraudsters</b></li>

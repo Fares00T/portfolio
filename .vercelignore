@@ -1,3 +1,4 @@
 # local secrets and Vercel settings
 .env*
 .vercel/
+/scene/
