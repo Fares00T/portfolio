@@ -14,10 +14,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réduire les faux refus de paiement, Fares Tinakiche</title>
 <meta name="description" content="Une étude de cas produit : une passerelle de paiement refuse de vrais clients depuis que le Hosted Checkout est devenu le choix par défaut. Comment j'en trouverais la cause, la corrigerais et prouverais que ça marche.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111317'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' text-anchor='middle' fill='white'%3EFT%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Réduire les faux refus de paiement, Fares Tinakiche">
+<meta property="og:description" content="Une étude de cas produit : une passerelle de paiement refuse de vrais clients depuis que le Hosted Checkout est devenu le choix par défaut. Comment j'en trouverais la cause, la corrigerais et prouverais que ça marche.">
+<meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600..800&family=Funnel+Sans:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css">
   <!-- Vercel Web Analytics (private dashboard in the Vercel project) -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -30,11 +35,12 @@
 <main id="main">
 <article class="wrap narrow">
   <a class="back" href="../index.html#work">&larr; Tous les projets</a>
-  <header class="cs-head cs-hero rv" style="--tint:#efeafd;--c:#6a3df0"><div>
+  <header class="cs-head cs-hero rv" style="--tint:#e6e0fd;--c:#6a3df0"><div>
     <span class="label">Étude de cas produit, 2026</span>
     <h1>Réduire les faux refus de paiement</h1>
     <p class="lede">Une passerelle de paiement s'est mise à refuser des clients qui n'avaient rien fait de mal. Comment j'en trouverais la cause, la corrigerais sans affaiblir la protection contre la fraude, et prouverais que ça marche.</p>
   </div>
+    <img class="cs-scene" src="../../assets/scene/check.webp" width="1200" height="960" alt="">
     <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Structure de l'étude de cas">
       <li style="--n:0"><span class="k">Signal</span><b>Alertes de fraude en hausse depuis 6 semaines, la plupart légitimes</b></li>
       <li style="--n:1"><span class="k">Cause</span><b>Le Hosted Checkout pousse les clients à réessayer comme des fraudeurs</b></li>

@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-scene",
+  "private": true,
+  "description": "3D delivery line for the portfolio homepage. Run `npm install` then `npm run build` to rebuild ../assets/scene.js",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild scene.js --bundle --minify --format=esm --target=es2020 --outfile=../assets/scene.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
