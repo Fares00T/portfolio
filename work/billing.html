@@ -12,11 +12,11 @@
 <script defer src="../assets/track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Automatic B2B billing at Okadoo, Fares Tinakiche</title>
-<meta name="description" content="Okadoo generates every B2B document automatically, from pro forma invoice to credit note, with exchanges and refunds across customer, supplier and admin.">
+<title>Automatic B2B billing and refunds, Fares Tinakiche</title>
+<meta name="description" content="How I designed automatic billing on Okadoo: five documents from pro forma to credit note, 1,170+ created, and one rule that settles every refund.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Automatic B2B billing at Okadoo, Fares Tinakiche">
-<meta property="og:description" content="Okadoo generates every B2B document automatically, from pro forma invoice to credit note, with exchanges and refunds across customer, supplier and admin.">
+<meta property="og:title" content="Automatic B2B billing and refunds, Fares Tinakiche">
+<meta property="og:description" content="How I designed automatic billing on Okadoo: five documents from pro forma to credit note, 1,170+ created, and one rule that settles every refund.">
 <meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -28,85 +28,95 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body style="--tint:#d8f1e6;--c:#36b891">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav"><div class="wrap"><a class="brand" href="../index.html">Fares Tinakiche</a><ul><li class="l"><a href="../index.html#work">Work</a></li><li class="l"><a href="../index.html#about">About</a></li><li class="l"><a href="../index.html#cv">CV</a></li><li><a class="lang" href="../fr/work/billing.html" hreflang="fr" lang="fr" title="Version française">FR</a></li><li><a class="btn" href="mailto:tinakiche.fa@gmail.com">Email me</a></li></ul></div></header>
 
-<main id="main">
-<article class="wrap narrow">
-  <a class="back" href="../index.html#work">&larr; All work</a>
-  <header class="cs-head cs-hero rv" style="--tint:#d8f1e6;--c:#2ba584"><div>
-    <span class="label">Okadoo, Maystro Delivery, 2026</span>
-    <h1>Automatic B2B billing, exchanges and refunds</h1>
-    <p class="lede">B2B customers need a full paper trail for every order. Okadoo now generates each document automatically as the order moves, including when part of a shipment comes back.</p>
-  </div>
-    <img class="cs-scene" src="../assets/scene/billing.webp" width="1200" height="960" alt="">
-    <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Project timeline">
-      <li style="--n:0"><span class="k">Before</span><b>One order needed several documents, issued by hand</b></li>
-      <li style="--n:1"><span class="k">Needed</span><b>A full paper trail, including partial returns</b></li>
-      <li style="--n:2"><span class="k">Built</span><b>5 documents generated as the order moves</b></li>
-      <li style="--n:3" class="now"><span class="k">Now</span><b>Shipped across customer, supplier and admin</b></li>
-    </ol></div></div>
-  </header>
+<main id="main" class="wrap">
+<a class="back" href="../index.html#work">All work</a>
+<article>
+<header class="cs-hero"><div>
+<p class="where">Okadoo, by Maystro Delivery, 2026</p>
+<h1>Five documents for one order, written by the system</h1>
+<p class="lede">A business can’t just get a receipt. I designed the billing that creates each document as an order moves, and the rules for what happens when goods come back.</p>
+</div><img src="../assets/scene/billing.webp" width="1200" height="960" alt=""></header>
 
-  <dl class="meta rv">
-    <div><dt>My role</dt><dd>Product Manager</dd></div>
-    <div><dt>Team</dt><dd>6 engineers, 1 designer</dd></div>
-    <div><dt>Sides</dt><dd>Customer, supplier, admin</dd></div>
-    <div><dt>Status</dt><dd><span class="tag ok">Shipped</span></dd></div>
-  </dl>
+<section class="short"><div>
+<h2>The short version</h2>
+<p>When a business buys stock, its accountant needs paper for every step: the quote, the invoice, the delivery, and a credit note if something is returned. Okadoo now creates these on its own, more than 1,170 of them since March 2026.</p>
+<p>Creating the documents was the easy half. The hard half was refunds, because a return can happen before, during or after payment. One rule covers all of it, and you can try it further down.</p>
+</div><dl class="facts">
+<div><dt>My role</dt><dd>Product manager. I defined the documents and refund rules, and led delivery</dd></div>
+<div><dt>Team</dt><dd>6 engineers, 1 designer</dd></div>
+<div><dt>Used by</dt><dd>Customers, suppliers and the Okadoo team</dd></div>
+<div><dt>Status</dt><dd>Live</dd></div>
+</dl></section>
 
-  <div class="tldr rv">
-    <div><h3>Problem</h3><p>One order needs several documents for the customer and the supplier, not a single receipt.</p></div>
-    <div><h3>My role</h3><p>Defined the document flow and the return rules, and led delivery across all three sides.</p></div>
-    <div class="out"><h3>Outcome</h3><b>5 documents</b><p>Generated automatically, from pro forma invoice to credit note.</p></div>
-  </div>
+<div class="read">
+<nav class="toc" aria-label="Chapters"><ol><li><a href="#problem">The problem</a></li><li><a href="#chain">Follow one order</a></li><li><a href="#refunds">The refund rule</a></li><li><a href="#team">Working with engineers</a></li><li><a href="#decisions">Three decisions</a></li><li><a href="#result">Result and lessons</a></li></ol></nav>
+<div>
+<section class="ch" id="problem">
+<h2>One order, three parties, and each needs different paper</h2>
+<p>If you buy a lamp online, one receipt is enough. When a shop buys forty lamps to resell, the purchase has to appear correctly in three sets of books.</p>
+<div class="fig"><div class="three">
+<div class="card"><h4>The customer</h4><p>Needs to approve the cost first, book the invoice, and check the goods on arrival.</p></div>
+<div class="card"><h4>The supplier</h4><p>Needs a clear order that says what to prepare.</p></div>
+<div class="card"><h4>Okadoo</h4><p>Needs every amount to match what was really paid and really delivered.</p></div>
+</div></div>
+<p style="margin-top:24px">By hand, each document is a small task that someone has to remember. Miss one, and it comes back weeks later as a question from an accountant.</p>
+</section>
 
-  <div class="cs-body">
-    <h2 class="rv">Goal</h2>
-    <p class="rv">Every order should produce the documents customers and suppliers need for their accounts, without anyone creating them by hand.</p>
+<section class="ch" id="chain">
+<h2>Each step of the order creates the next document</h2>
+<p>The idea is that nobody “makes an invoice”. The order moves, and the right document appears. Follow an order of 100,000 DZD from start to finish.</p>
+<div class="fig"><div class="pick" data-steps data-label="Documents of one order">
+<section class="pane" data-tab="1. Pro forma"><div class="docs"><div><h4>The customer places the order</h4><p>They get a pro forma invoice: the full cost, before any money moves. A manager can approve it, or a bank transfer can be made from it.</p></div><div class="paper"><h5>Pro forma invoice</h5><div><span>10 office chairs</span><span>60,000</span></div><div><span>4 desks</span><span>40,000</span></div><div><span>Total</span><span>100,000 DZD</span></div></div></div></section>
+<section class="pane" data-tab="2. Purchase order"><div class="docs"><div><h4>The supplier is told what to prepare</h4><p>The supplier receives a purchase order. It lists the goods and quantities, so there is no phone call and no retyping.</p></div><div class="paper"><h5>Purchase order</h5><div><span>Office chairs</span><span>10</span></div><div><span>Desks</span><span>4</span></div><div><span>To prepare</span><span>14 items</span></div></div></div></section>
+<section class="pane" data-tab="3. Final invoice"><div class="docs"><div><h4>The order is ready to ship</h4><p>Now the content is certain, so the final invoice is created. This is the one the customer pays and their accountant books.</p></div><div class="paper"><h5>Final invoice</h5><div><span>10 office chairs</span><span>60,000</span></div><div><span>4 desks</span><span>40,000</span></div><div><span>To pay</span><span>100,000 DZD</span></div></div></div></section>
+<section class="pane" data-tab="4. Delivery note"><div class="docs"><div><h4>The goods arrive</h4><p>A delivery note comes with them. The customer counts the boxes against it, so both sides agree on what was delivered.</p></div><div class="paper"><h5>Delivery note</h5><div><span>Office chairs</span><span>10 delivered</span></div><div><span>Desks</span><span>4 delivered</span></div><div><span>Received by</span><span>Customer</span></div></div></div></section>
+<section class="pane" data-tab="5. Credit note"><div class="docs"><div><h4>Three chairs come back</h4><p>This one only exists when something is returned. It doesn’t change the invoice. It is a second document that takes back exactly what was returned.</p></div><div class="paper"><h5>Credit note</h5><div><span>3 office chairs returned</span><span>−18,000</span></div><div><span>Linked to</span><span>the final invoice</span></div><div><span>New amount due</span><span>82,000 DZD</span></div></div></div></section>
+</div></div>
+<p class="cap">An invented order, with round numbers and tax left out to keep it readable.</p>
+</section>
 
-    <h2 class="rv">What customers and suppliers needed</h2>
-    <p class="rv">A business buyer needs paperwork for its own accounting: a quote before buying, an invoice to pay, a delivery note to check the goods, and a credit note when something comes back. The supplier needs a purchase order to prepare the shipment. And returns are often partial: one damaged carton, not the whole order.</p>
+<section class="ch" id="refunds">
+<h2>A credit note is not the same as money</h2>
+<p>This is the part of refunds that is easiest to get wrong. When goods come back, two separate questions get mixed up:</p>
+<ul class="list"><li>What is the order worth now? That is the <strong>credit note</strong>.</li><li>Does anyone need to send money? That depends on <strong>what was already paid</strong>.</li></ul>
+<p>Some clients pay everything first, some pay half before and half after delivery, and some haven’t paid yet when they return goods. Listing every combination gave 12 situations. All of them come down to one rule:</p>
+<p class="big" style="margin-top:22px">Take the credit note off the invoice. If the customer has paid less than what is left, they owe the difference. If they have paid more, we send the difference back.</p>
+<div class="fig"><h3>Try it on the 100,000 DZD order</h3>
+<div class="calc" data-owed="The customer keeps some goods they haven’t fully paid for. No money goes back; what they still owe just gets smaller." data-send="The customer has paid more than the goods they kept are worth, so the difference goes back to them." data-even="What they paid matches what they kept. The credit note settles the order, and no money moves at all.">
+<div><fieldset><legend>What has the customer paid?</legend><label><input type="radio" name="paid" value="0">Nothing yet</label><label><input type="radio" name="paid" value="50000" checked>The first half, 50,000</label><label><input type="radio" name="paid" value="100000">All of it, 100,000</label></fieldset>
+<fieldset><legend>What comes back?</legend><label><input type="radio" name="back" value="18000" checked>3 chairs, worth 18,000</label><label><input type="radio" name="back" value="50000">5 chairs and 2 desks, worth 50,000</label><label><input type="radio" name="back" value="70000">5 chairs and 4 desks, worth 70,000</label><label><input type="radio" name="back" value="100000">Everything</label></fieldset></div>
+<output class="card" aria-live="polite"><span class="sum"><span>Credit note</span><b data-o="credit">18,000 DZD</b></span><span class="sum"><span>The order is now worth</span><b data-o="net">82,000 DZD</b></span><span class="sum"><span>Customer still owes</span><b data-o="owed">32,000 DZD</b></span><span class="sum"><span>Sent back to customer</span><b data-o="send">0 DZD</b></span><span class="say" style="display:block">The customer keeps some goods they haven’t fully paid for. No money goes back; what they still owe just gets smaller.</span></output>
+</div></div>
+<p style="margin-top:24px">I specified it so that the person handling a return never has to work out which case they are in. The system reads the order, then shows the credit note, the new balance and the amount to send back before anyone confirms.</p>
+</section>
 
-    <h2 class="rv">The document chain</h2>
-    <p class="rv">Each step of an order produces the document the next person needs.</p>
-    <div class="figure rv">
-      <ol class="chain">
-        <li><b>Pro forma invoice</b>To the customer, so they see the full cost before ordering</li>
-        <li><b>Purchase order</b>To the supplier, to place the order</li>
-        <li><b>Final invoice</b>To the customer, as the bill to pay</li>
-        <li><b>Delivery note</b>Handed to the customer with the delivery</li>
-        <li class="alt"><b>Credit note</b>Issued on a refund or return, for a full or a partial shipment</li>
-      </ol>
-    </div>
-    <p class="caption rv">Steps 1 to 4 follow every order. The credit note only appears when something comes back.</p>
+<section class="ch" id="team">
+<h2>I gave the developers 12 cases to play, not a long document</h2>
+<p>A table with 12 rows of accounting is easy to misread. So I turned it into a clickable prototype of the dashboard, where each case is an order you can play from start to finish: create it, pay it, deliver it, return it, and watch the documents and the balance change at each step.</p>
+<p>The same 12 cases then work as the test list. If case 9 gives a different amount from the prototype, something is wrong, and there is nothing to debate.</p>
+</section>
 
-    <h2 class="rv">Exchanges and refunds</h2>
-    <p class="rv">Returns touch three parties, so we built one flow that all of them share and connected it to credit notes.</p>
-    <div class="figure rv">
-      <div class="sides3">
-        <div><b>Customer</b><span>Requests an exchange or a refund on an order</span></div>
-        <div><b>Supplier</b><span>Sees the request and handles the product side</span></div>
-        <div><b>Admin</b><span>Oversees and resolves every case</span></div>
-      </div>
-    </div>
+<section class="ch" id="decisions">
+<h2>Three decisions, and what each one cost</h2>
+<div class="dec"><h3>Create documents automatically, or on request?</h3><div><p><strong>Automatically.</strong> A button still depends on someone remembering to press it.</p><p><strong>The cost</strong> Order statuses must be right. If an order is marked “ready to ship” by mistake, a real invoice is created by mistake too.</p></div></div>
+<div class="dec"><h3>Full refunds first, or partial returns from day one?</h3><div><p><strong>Partial from day one.</strong> A business that finds one damaged box wants to return that box, not the whole order.</p><p><strong>The cost</strong> A longer first version, because returns work line by line. Without it, every small return would have become manual work for finance.</p></div></div>
+<div class="dec"><h3>One return screen, or one for each side?</h3><div><p><strong>One case, seen from three sides.</strong> The customer asks, the supplier deals with the goods, and the Okadoo team settles it. They all look at the same request, so nobody works from an old version.</p><p><strong>The cost</strong> Three interfaces to design and release together, instead of starting with the internal one.</p></div></div>
+</section>
 
-    <h2 class="rv">Decisions and trade-offs</h2>
-    <ul class="decisions rv">
-      <li><b>Generate documents automatically, not on request</b><span>Each document is created when the order reaches its step, so nobody has to remember to issue it.</span><span class="cost">Order statuses have to be accurate, because a wrong status issues the wrong document.</span></li>
-      <li><b>Handle partial returns from the start</b><span>A customer can send back the whole shipment or only part of it. The credit note covers exactly what came back.</span><span class="cost">Line-level returns are more work than whole-order refunds, so v1 took longer. Without them, every partial return would turn into manual work for finance.</span></li>
-      <li><b>One return flow for three sides</b><span>Customer, supplier and admin see the same case, which ties refunds and billing together.</span><span class="cost">Three interfaces to design and ship together instead of starting with admin only.</span></li>
-    </ul>
-
-    <h2 class="rv">Result</h2>
-    <p class="rv">Every Okadoo order now produces its documents automatically, and exchanges and refunds run through one flow shared by customer, supplier and admin.</p>
-
-    <h2 class="rv">What I'd do differently</h2>
-    <p class="rv">I'd bring finance in even earlier. Billing rules look simple until a partial return meets a discount, and those edge cases are cheaper to settle in the PRD than in QA.</p>
-
-    <a class="next-cs rv" href="bayti.html"><div><span>Next case study</span><b>Bayti, a real-estate marketplace</b></div><span aria-hidden="true">&rarr;</span></a>
-  </div>
+<section class="ch" id="result">
+<h2>1,170+ documents that nobody had to write</h2>
+<p>That is the count between March and early December 2026. Orders on Okadoo now produce their documents on their own, and exchanges and refunds follow one flow that the customer, the supplier and the team all share.</p>
+<h3>What I would do differently</h3>
+<p>I would bring finance in from the first week. Billing rules look simple until a partial return meets a half-paid order, and some questions are not product questions at all. How tax applies to a first payment is a good example. Those answers are cheap while you are writing the spec and expensive once testing has started.</p>
+<p class="note">Okadoo’s screens are not public, so the documents here are drawn for this page. I’m happy to walk through the details in an interview.</p>
+</section>
+<a class="next-cs" href="bayti.html"><div><span>Next case study</span><b>Bayti, a property site where you know who is selling</b></div></a>
+</div>
+</div>
 </article>
 </main>
 

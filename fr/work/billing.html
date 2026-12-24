@@ -12,11 +12,11 @@
 <script defer src="../../assets/track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Facturation B2B automatisée chez Okadoo, Fares Tinakiche</title>
-<meta name="description" content="Okadoo génère automatiquement chaque document B2B, de la facture pro forma à l'avoir, avec échanges et remboursements côté client, fournisseur et admin.">
+<title>Facturation B2B et remboursements automatiques, Fares Tinakiche</title>
+<meta name="description" content="Comment j'ai conçu la facturation automatique d'Okadoo : cinq documents, de la pro forma à l'avoir, plus de 1 170 créés, et une seule règle pour tous les remboursements.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Facturation B2B automatisée chez Okadoo, Fares Tinakiche">
-<meta property="og:description" content="Okadoo génère automatiquement chaque document B2B, de la facture pro forma à l'avoir, avec échanges et remboursements côté client, fournisseur et admin.">
+<meta property="og:title" content="Facturation B2B et remboursements automatiques, Fares Tinakiche">
+<meta property="og:description" content="Comment j'ai conçu la facturation automatique d'Okadoo : cinq documents, de la pro forma à l'avoir, plus de 1 170 créés, et une seule règle pour tous les remboursements.">
 <meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
@@ -28,89 +28,99 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body style="--tint:#d8f1e6;--c:#36b891">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="nav" id="nav"><div class="wrap"><a class="brand" href="../index.html">Fares Tinakiche</a><ul><li class="l"><a href="../index.html#work">Projets</a></li><li class="l"><a href="../index.html#about">Parcours</a></li><li class="l"><a href="../index.html#cv">CV</a></li><li><a class="lang" href="../../work/billing.html" hreflang="en" lang="en" title="English version">EN</a></li><li><a class="btn" href="mailto:tinakiche.fa@gmail.com">M'écrire</a></li></ul></div></header>
 
-<main id="main">
-<article class="wrap narrow">
-  <a class="back" href="../index.html#work">&larr; Tous les projets</a>
-  <header class="cs-head cs-hero rv" style="--tint:#d8f1e6;--c:#2ba584"><div>
-    <span class="label">Okadoo, Maystro Delivery, 2026</span>
-    <h1>Facturation B2B, échanges et remboursements automatisés</h1>
-    <p class="lede">Les clients B2B ont besoin d'une trace documentaire complète pour chaque commande. Okadoo génère désormais chaque document automatiquement au fil de la commande, y compris quand une partie de la livraison est retournée.</p>
-  </div>
-    <img class="cs-scene" src="../../assets/scene/fr-billing.webp" width="1200" height="960" alt="">
-    <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Chronologie du projet">
-      <li style="--n:0"><span class="k">Avant</span><b>Une commande demandait plusieurs documents, émis à la main</b></li>
-      <li style="--n:1"><span class="k">Besoin</span><b>Une trace complète, retours partiels compris</b></li>
-      <li style="--n:2"><span class="k">Réalisé</span><b>5 documents générés au fil de la commande</b></li>
-      <li style="--n:3" class="now"><span class="k">Auj.</span><b>Livré côté client, fournisseur et admin</b></li>
-    </ol></div></div>
-  </header>
+<main id="main" class="wrap">
+<a class="back" href="../index.html#work">Tous les projets</a>
+<article>
+<header class="cs-hero"><div>
+<p class="where">Okadoo, par Maystro Delivery, 2026</p>
+<h1>Cinq documents pour une commande, créés par le système</h1>
+<p class="lede">Une entreprise ne peut pas se contenter d’un ticket. J’ai conçu la facturation qui crée chaque document au fil de la commande, et les règles à suivre quand la marchandise revient.</p>
+</div><img src="../../assets/scene/fr-billing.webp" width="1200" height="960" alt=""></header>
 
-  <dl class="meta rv">
-    <div><dt>Mon rôle</dt><dd>Product Manager</dd></div>
-    <div><dt>Équipe</dt><dd>6 ingénieurs, 1 designer</dd></div>
-    <div><dt>Côtés</dt><dd>Client, fournisseur, admin</dd></div>
-    <div><dt>Statut</dt><dd><span class="tag ok">Livré</span></dd></div>
-  </dl>
+<section class="short"><div>
+<h2>L’essentiel</h2>
+<p>Quand une entreprise achète du stock, son comptable a besoin d’un document à chaque étape : le devis, la facture, la livraison, et un avoir si quelque chose est retourné. Okadoo les crée maintenant tout seul, plus de 1 170 depuis mars 2026.</p>
+<p>Créer les documents était la moitié facile. La moitié difficile, c’était les remboursements, car un retour peut arriver avant, pendant ou après le paiement. Une seule règle couvre tous les cas, et vous pouvez l’essayer plus bas.</p>
+</div><dl class="facts">
+<div><dt>Mon rôle</dt><dd>Product manager : définition des documents et des règles de remboursement, et livraison</dd></div>
+<div><dt>Équipe</dt><dd>6 ingénieurs, 1 designer</dd></div>
+<div><dt>Utilisé par</dt><dd>Clients, fournisseurs et équipe Okadoo</dd></div>
+<div><dt>Statut</dt><dd>En ligne</dd></div>
+</dl></section>
 
-  <div class="tldr rv">
-    <div><h3>Problème</h3><p>Une commande nécessite plusieurs documents pour le client et le fournisseur, pas un simple reçu.</p></div>
-    <div><h3>Mon rôle</h3><p>Définition du flux documentaire et des règles de retour, et pilotage de la livraison sur les trois interfaces.</p></div>
-    <div class="out"><h3>Résultat</h3><b>5 documents</b><p>Générés automatiquement, de la facture pro forma à l'avoir.</p></div>
-  </div>
+<div class="read">
+<nav class="toc" aria-label="Chapitres"><ol><li><a href="#problem">Le problème</a></li><li><a href="#chain">Suivre une commande</a></li><li><a href="#refunds">La règle de remboursement</a></li><li><a href="#team">Avec les développeurs</a></li><li><a href="#decisions">Trois décisions</a></li><li><a href="#result">Résultat et leçons</a></li></ol></nav>
+<div>
+<section class="ch" id="problem">
+<h2>Une commande, trois parties, et chacune a besoin de ses documents</h2>
+<p>Pour une lampe achetée en ligne, un reçu suffit. Quand un commerce achète quarante lampes pour les revendre, l’achat doit apparaître correctement dans trois comptabilités.</p>
+<div class="fig"><div class="three">
+<div class="card"><h4>Le client</h4><p>Il doit approuver le coût, enregistrer la facture et vérifier la marchandise à l’arrivée.</p></div>
+<div class="card"><h4>Le fournisseur</h4><p>Il lui faut un bon clair qui dit quoi préparer.</p></div>
+<div class="card"><h4>Okadoo</h4><p>Chaque montant doit correspondre à ce qui a vraiment été payé et livré.</p></div>
+</div></div>
+<p style="margin-top:24px">À la main, chaque document est une petite tâche à laquelle quelqu’un doit penser. Un oubli, et il revient des semaines plus tard sous forme de question d’un comptable.</p>
+</section>
 
-  <div class="cs-body">
-    <h2 class="rv">Objectif</h2>
-    <p class="rv">Chaque commande doit produire les documents dont clients et fournisseurs ont besoin pour leur comptabilité, sans que personne ne les crée à la main.</p>
+<section class="ch" id="chain">
+<h2>Chaque étape de la commande crée le document suivant</h2>
+<p>L’idée : personne ne « fait une facture ». La commande avance, et le bon document apparaît. Suivez une commande de 100 000 DA du début à la fin.</p>
+<div class="fig"><div class="pick" data-steps data-label="Documents d’une commande">
+<section class="pane" data-tab="1. Pro forma"><div class="docs"><div><h4>Le client passe commande</h4><p>Il reçoit une facture pro forma : le coût complet, avant tout paiement. Un responsable peut l’approuver, et elle peut servir de base à un virement.</p></div><div class="paper"><h5>Facture pro forma</h5><div><span>10 chaises de bureau</span><span>60 000</span></div><div><span>4 bureaux</span><span>40 000</span></div><div><span>Total</span><span>100 000 DA</span></div></div></div></section>
+<section class="pane" data-tab="2. Bon de commande"><div class="docs"><div><h4>Le fournisseur sait quoi préparer</h4><p>Il reçoit un bon de commande avec les articles et les quantités. Pas d’appel, pas de ressaisie.</p></div><div class="paper"><h5>Bon de commande</h5><div><span>Chaises de bureau</span><span>10</span></div><div><span>Bureaux</span><span>4</span></div><div><span>À préparer</span><span>14 articles</span></div></div></div></section>
+<section class="pane" data-tab="3. Facture finale"><div class="docs"><div><h4>La commande est prête à partir</h4><p>Le contenu est maintenant certain, donc la facture finale est créée. C’est celle que le client paie et que son comptable enregistre.</p></div><div class="paper"><h5>Facture finale</h5><div><span>10 chaises de bureau</span><span>60 000</span></div><div><span>4 bureaux</span><span>40 000</span></div><div><span>À payer</span><span>100 000 DA</span></div></div></div></section>
+<section class="pane" data-tab="4. Bon de livraison"><div class="docs"><div><h4>La marchandise arrive</h4><p>Un bon de livraison l’accompagne. Le client compte les colis avec ce bon, et les deux parties sont d’accord sur ce qui a été livré.</p></div><div class="paper"><h5>Bon de livraison</h5><div><span>Chaises de bureau</span><span>10 livrées</span></div><div><span>Bureaux</span><span>4 livrés</span></div><div><span>Reçu par</span><span>Le client</span></div></div></div></section>
+<section class="pane" data-tab="5. Avoir"><div class="docs"><div><h4>Trois chaises reviennent</h4><p>L’avoir n’existe que si quelque chose est retourné. Il ne modifie pas la facture. C’est un second document, qui retire exactement ce qui est revenu.</p></div><div class="paper"><h5>Avoir</h5><div><span>3 chaises retournées</span><span>−18 000</span></div><div><span>Lié à</span><span>la facture finale</span></div><div><span>Nouveau montant dû</span><span>82 000 DA</span></div></div></div></section>
+</div></div>
+<p class="cap">Commande inventée, avec des chiffres ronds et sans la TVA pour rester lisible.</p>
+</section>
 
-    <h2 class="rv">Ce dont clients et fournisseurs avaient besoin</h2>
-    <p class="rv">Un acheteur professionnel a besoin de documents pour sa propre comptabilité : un devis avant l'achat, une facture à régler, un bon de livraison pour vérifier la marchandise et un avoir quand quelque chose est retourné. Le fournisseur a besoin d'un bon de commande pour préparer l'expédition. Et les retours sont souvent partiels : un carton abîmé, pas toute la commande.</p>
+<section class="ch" id="refunds">
+<h2>Un avoir, ce n’est pas de l’argent</h2>
+<p>C’est la partie des remboursements où il est le plus facile de se tromper. Quand la marchandise revient, deux questions se mélangent :</p>
+<ul class="list"><li>Combien vaut la commande maintenant ? C’est l’<strong>avoir</strong>.</li><li>Quelqu’un doit-il envoyer de l’argent ? Cela dépend de <strong>ce qui a déjà été payé</strong>.</li></ul>
+<p>Certains clients paient tout d’avance, d’autres la moitié avant et la moitié après la livraison, et d’autres n’ont encore rien payé au moment du retour. La liste de toutes les combinaisons donne 12 situations. Elles se ramènent toutes à une règle :</p>
+<p class="big" style="margin-top:22px">On retire l’avoir de la facture. Si le client a payé moins que ce qui reste, il doit la différence. S’il a payé plus, on lui renvoie la différence.</p>
+<div class="fig"><h3>Essayez avec la commande de 100 000 DA</h3>
+<div class="calc" data-owed="Le client garde des articles qu’il n’a pas fini de payer. On ne lui renvoie rien : ce qu’il doit encore diminue, c’est tout." data-send="Le client a payé plus que la valeur de ce qu’il garde. La différence lui est donc renvoyée." data-even="Ce qu’il a payé correspond à ce qu’il garde. L’avoir solde la commande, et aucun argent ne bouge.">
+<div><fieldset><legend>Qu’a payé le client ?</legend><label><input type="radio" name="paid" value="0">Rien pour l’instant</label><label><input type="radio" name="paid" value="50000" checked>La première moitié, 50 000</label><label><input type="radio" name="paid" value="100000">La totalité, 100 000</label></fieldset>
+<fieldset><legend>Qu’est-ce qui revient ?</legend><label><input type="radio" name="back" value="18000" checked>3 chaises, valeur 18 000</label><label><input type="radio" name="back" value="50000">5 chaises et 2 bureaux, valeur 50 000</label><label><input type="radio" name="back" value="70000">5 chaises et 4 bureaux, valeur 70 000</label><label><input type="radio" name="back" value="100000">Tout</label></fieldset></div>
+<output class="card" aria-live="polite"><span class="sum"><span>Avoir</span><b data-o="credit">18 000 DA</b></span><span class="sum"><span>La commande vaut maintenant</span><b data-o="net">82 000 DA</b></span><span class="sum"><span>Le client doit encore</span><b data-o="owed">32 000 DA</b></span><span class="sum"><span>Renvoyé au client</span><b data-o="send">0 DA</b></span><span class="say" style="display:block">Le client garde des articles qu’il n’a pas fini de payer. On ne lui renvoie rien : ce qu’il doit encore diminue, c’est tout.</span></output>
+</div></div>
+<p style="margin-top:24px">J’ai spécifié la règle pour que la personne qui traite un retour n’ait jamais à deviner dans quel cas elle se trouve. Le système lit la commande, puis affiche l’avoir, le nouveau solde et le montant à renvoyer avant toute confirmation.</p>
+</section>
 
-    <h2 class="rv">La chaîne documentaire</h2>
-    <p class="rv">Chaque étape d'une commande produit le document dont la personne suivante a besoin.</p>
-    <div class="figure rv">
-      <ol class="chain">
-        <li><b>Facture pro forma</b>Au client, pour qu'il voie le coût total avant de commander</li>
-        <li><b>Bon de commande</b>Au fournisseur, pour passer la commande</li>
-        <li><b>Facture définitive</b>Au client, comme facture à régler</li>
-        <li><b>Bon de livraison</b>Remis au client avec la livraison</li>
-        <li class="alt"><b>Avoir</b>Émis lors d'un remboursement ou d'un retour, total ou partiel</li>
-      </ol>
-    </div>
-    <p class="caption rv">Les étapes 1 à 4 accompagnent chaque commande. L'avoir n'apparaît qu'en cas de retour.</p>
+<section class="ch" id="team">
+<h2>J’ai donné aux développeurs 12 cas à jouer, pas un long document</h2>
+<p>Un tableau de 12 lignes de comptabilité est facile à mal lire. J’en ai donc fait un prototype cliquable du tableau de bord. Chaque cas y est une commande à jouer du début à la fin : la créer, la payer, la livrer, la retourner, et voir les documents et le solde changer à chaque étape.</p>
+<p>Les 12 mêmes cas servent ensuite de liste de tests. Si le cas 9 donne un autre montant que le prototype, il y a une erreur, et rien à débattre.</p>
+</section>
 
-    <h2 class="rv">Échanges et remboursements</h2>
-    <p class="rv">Les retours concernent trois parties, nous avons donc construit un parcours unique, partagé par toutes, et relié aux avoirs.</p>
-    <div class="figure rv">
-      <div class="sides3">
-        <div><b>Client</b><span>Demande un échange ou un remboursement sur une commande</span></div>
-        <div><b>Fournisseur</b><span>Voit la demande et gère la partie produit</span></div>
-        <div><b>Admin</b><span>Supervise et résout chaque dossier</span></div>
-      </div>
-    </div>
+<section class="ch" id="decisions">
+<h2>Trois décisions, et ce que chacune a coûté</h2>
+<div class="dec"><h3>Créer les documents automatiquement, ou à la demande ?</h3><div><p><strong>Automatiquement.</strong> Un bouton dépend encore de quelqu’un qui pense à cliquer.</p><p><strong>Le prix à payer</strong> Les statuts de commande doivent être justes. Si une commande est marquée « prête à partir » par erreur, une vraie facture est créée par erreur aussi.</p></div></div>
+<div class="dec"><h3>D’abord les retours complets, ou les retours partiels dès le début ?</h3><div><p><strong>Partiels dès le début.</strong> Une entreprise qui trouve un carton abîmé veut rendre ce carton, pas toute la commande.</p><p><strong>Le prix à payer</strong> Une première version plus longue, car les retours se font ligne par ligne. Sans cela, chaque petit retour serait devenu du travail manuel pour la finance.</p></div></div>
+<div class="dec"><h3>Un seul écran de retour, ou un par partie ?</h3><div><p><strong>Un seul dossier, vu de trois côtés.</strong> Le client fait la demande, le fournisseur s’occupe de la marchandise et l’équipe Okadoo tranche. Tous voient la même demande, donc personne ne travaille sur une ancienne version.</p><p><strong>Le prix à payer</strong> Trois interfaces à concevoir et à livrer ensemble, au lieu de commencer par l’outil interne.</p></div></div>
+</section>
 
-    <h2 class="rv">Décisions et compromis</h2>
-    <ul class="decisions rv">
-      <li><b>Générer les documents automatiquement, pas à la demande</b><span>Chaque document est créé quand la commande atteint l'étape correspondante, personne n'a donc à penser à l'émettre.</span><span class="cost">Les statuts de commande doivent être exacts, car un mauvais statut émet le mauvais document.</span></li>
-      <li><b>Gérer les retours partiels dès le départ</b><span>Un client peut renvoyer toute la livraison ou seulement une partie. L'avoir couvre exactement ce qui a été retourné.</span><span class="cost">Les retours ligne par ligne demandent plus de travail qu'un remboursement global, la v1 a donc pris plus de temps. Sans eux, chaque retour partiel serait devenu du travail manuel pour la finance.</span></li>
-      <li><b>Un seul parcours de retour pour trois interfaces</b><span>Client, fournisseur et admin voient le même dossier, ce qui relie remboursements et facturation.</span><span class="cost">Trois interfaces à concevoir et livrer ensemble, au lieu de commencer par l'admin seul.</span></li>
-    </ul>
-
-    <h2 class="rv">Résultat</h2>
-    <p class="rv">Chaque commande Okadoo produit désormais ses documents automatiquement, et les échanges et remboursements passent par un parcours unique partagé entre client, fournisseur et admin.</p>
-
-    <h2 class="rv">Ce que je ferais autrement</h2>
-    <p class="rv">J'impliquerais la finance encore plus tôt. Les règles de facturation semblent simples jusqu'à ce qu'un retour partiel croise une remise, et ces cas limites coûtent moins cher à trancher dans le PRD qu'en recette.</p>
-
-    <a class="next-cs rv" href="bayti.html"><div><span>Étude de cas suivante</span><b>Bayti, une marketplace immobilière</b></div><span aria-hidden="true">&rarr;</span></a>
-  </div>
+<section class="ch" id="result">
+<h2>Plus de 1 170 documents que personne n’a eu à écrire</h2>
+<p>C’est le total entre mars et début décembre 2026. Les commandes d’Okadoo produisent maintenant leurs documents toutes seules. Les échanges et les remboursements suivent un seul parcours, partagé par le client, le fournisseur et l’équipe.</p>
+<h3>Ce que je ferais autrement</h3>
+<p>J’impliquerais la finance dès la première semaine. Les règles de facturation paraissent simples jusqu’à ce qu’un retour partiel rencontre une commande à moitié payée. Et certaines questions ne sont pas des questions produit, comme la TVA sur un premier paiement. Ces réponses coûtent peu pendant la rédaction de la spec, et cher une fois les tests commencés.</p>
+<p class="note">Les écrans d’Okadoo ne sont pas publics : les documents ont été dessinés pour cette page. Je peux détailler le projet en entretien.</p>
+</section>
+<a class="next-cs" href="bayti.html"><div><span>Étude de cas suivante</span><b>Bayti, un site immobilier où l’on sait qui vend</b></div></a>
+</div>
+</div>
 </article>
 </main>
 
-<footer class="foot"><div class="wrap"><div><h2>Vous recrutez un Product Manager ? Parlons-en.</h2><a class="mail" href="mailto:tinakiche.fa@gmail.com">tinakiche.fa@gmail.com</a></div><div class="actions"><a class="btn btn-light" href="https://www.linkedin.com/in/fares-tinakiche" target="_blank" rel="noopener">LinkedIn &#8599;</a><a class="btn btn-light" href="../../assets/Fares_Tinakiche_CV_FR.pdf" download>Télécharger le CV</a></div><small>Fares Tinakiche, Alger, 2026</small></div></footer>
+<footer class="foot"><div class="wrap"><div><h2>Vous recrutez un Product Manager&nbsp;? Parlons-en.</h2><a class="mail" href="mailto:tinakiche.fa@gmail.com">tinakiche.fa@gmail.com</a></div><div class="actions"><a class="btn btn-light" href="https://www.linkedin.com/in/fares-tinakiche" target="_blank" rel="noopener">LinkedIn &#8599;</a><a class="btn btn-light" href="../../assets/Fares_Tinakiche_CV_FR.pdf" download>Télécharger le CV</a></div><small>Fares Tinakiche, Alger, 2026</small></div></footer>
 <script src="../../assets/site.js"></script>
 </body>
 </html>

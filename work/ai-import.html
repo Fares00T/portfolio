@@ -12,11 +12,11 @@
 <script defer src="../assets/track.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI catalogue import at Okadoo, Fares Tinakiche</title>
-<meta name="description" content="Suppliers import their catalogue from a PDF, Excel or their website, and AI fills missing data and images.">
+<title>Turning supplier catalogues into listings with AI, Fares Tinakiche</title>
+<meta name="description" content="How I led an AI catalogue import on Okadoo: 3,083 products for 21 suppliers in the first week, 76% of them ready to sell, with a person approving every import.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="AI catalogue import at Okadoo, Fares Tinakiche">
-<meta property="og:description" content="Suppliers import their catalogue from a PDF, Excel or their website, and AI fills missing data and images.">
+<meta property="og:title" content="Turning supplier catalogues into listings with AI, Fares Tinakiche">
+<meta property="og:description" content="How I led an AI catalogue import on Okadoo: 3,083 products for 21 suppliers in the first week, 76% of them ready to sell, with a person approving every import.">
 <meta property="og:image" content="https://fares-tinakiche-portfolio.vercel.app/assets/scene/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -28,74 +28,99 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body style="--tint:#fbe3ee;--c:#f07ab0">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav"><div class="wrap"><a class="brand" href="../index.html">Fares Tinakiche</a><ul><li class="l"><a href="../index.html#work">Work</a></li><li class="l"><a href="../index.html#about">About</a></li><li class="l"><a href="../index.html#cv">CV</a></li><li><a class="lang" href="../fr/work/ai-import.html" hreflang="fr" lang="fr" title="Version française">FR</a></li><li><a class="btn" href="mailto:tinakiche.fa@gmail.com">Email me</a></li></ul></div></header>
 
-<main id="main">
-<article class="wrap narrow">
-  <a class="back" href="../index.html#work">&larr; All work</a>
-  <header class="cs-head cs-hero rv" style="--tint:#fbe3ee;--c:#d95a9a"><div>
-    <span class="label">Okadoo, Maystro Delivery, 2026</span>
-    <h1>AI catalogue import for suppliers</h1>
-    <p class="lede">Suppliers bring their catalogue the way they already have it. Okadoo turns it into complete listings, even when details or photos are missing.</p>
-  </div>
-    <img class="cs-scene" src="../assets/scene/catalogue.webp" width="1200" height="960" alt="">
-    <div class="cs-vis"><div class="tl3d" id="tl3d"><ol aria-label="Project timeline">
-      <li style="--n:0"><span class="k">Before</span><b>Catalogues arrived as PDFs, sheets and websites, full of gaps</b></li>
-      <li style="--n:1"><span class="k">Needed</span><b>Onboarding without retyping a whole catalogue</b></li>
-      <li style="--n:2"><span class="k">Built</span><b>AI fills missing details and finds or generates photos</b></li>
-      <li style="--n:3" class="now"><span class="k">Now</span><b>Shipped: import from 3 sources</b></li>
-    </ol></div></div>
-  </header>
+<main id="main" class="wrap">
+<a class="back" href="../index.html#work">All work</a>
+<article>
+<header class="cs-hero"><div>
+<p class="where">Okadoo, by Maystro Delivery, 2026</p>
+<h1>Turning a supplier’s catalogue into listings</h1>
+<p class="lede">Suppliers already have a catalogue, just never in our format. I led an import that reads it with AI and writes the listings. A person approves them before anything goes live.</p>
+</div><img src="../assets/scene/catalogue.webp" width="1200" height="960" alt=""></header>
 
-  <dl class="meta rv">
-    <div><dt>My role</dt><dd>Product Manager</dd></div>
-    <div><dt>Team</dt><dd>6 engineers, 1 designer</dd></div>
-    <div><dt>Users</dt><dd>5,700+ registered suppliers</dd></div>
-    <div><dt>Status</dt><dd><span class="tag ok">Shipped</span></dd></div>
-  </dl>
+<section class="short"><div>
+<h2>The short version</h2>
+<p>To sell on Okadoo, a supplier needs their products online with a name, a category, a price and a photo. Typing in hundreds of products by hand is slow, and it was the step that held new suppliers back.</p>
+<p>The import takes what they already have, a PDF, an Excel file or a website, and does most of that typing. In its first week it created 3,083 products for 21 suppliers, and 76% were ready to sell with no manual entry.</p>
+</div><dl class="facts">
+<div><dt>My role</dt><dd>Product manager. I owned it from discovery to launch: scope, PRD, priorities and delivery</dd></div>
+<div><dt>Team</dt><dd>6 engineers, 1 designer</dd></div>
+<div><dt>Used by</dt><dd>The Okadoo team, for its suppliers</dd></div>
+<div><dt>Status</dt><dd>Live</dd></div>
+</dl></section>
 
-  <div class="tldr rv">
-    <div><h3>Problem</h3><p>Supplier catalogues come as PDFs, spreadsheets or websites, often with missing details and no photos.</p></div>
-    <div><h3>My role</h3><p>Owned the feature from discovery to launch: scope, PRD, priorities and delivery.</p></div>
-    <div class="out"><h3>Outcome</h3><b>3,083 products</b><p>Imported for 21 suppliers in the first week, 76% of them ready to sell.</p></div>
-  </div>
+<div class="read">
+<nav class="toc" aria-label="Chapters"><ol><li><a href="#problem">The problem</a></li><li><a href="#how">How it works</a></li><li><a href="#review">The review screen</a></li><li><a href="#decisions">Four decisions</a></li><li><a href="#result">The result</a></li><li><a href="#learned">What I learned</a></li></ol></nav>
+<div>
+<section class="ch" id="problem">
+<h2>Every supplier has a catalogue. No two look the same.</h2>
+<p>One supplier sends the PDF they give to clients. Another keeps an Excel sheet. A third says “it’s all on my website”. The information is there, but it was made for people to read, not for a marketplace to use.</p>
+<p>It is also full of gaps. Names are shortened, categories are missing, prices sometimes include tax and sometimes don’t, and many products have no photo. Here is the distance the import has to cover.</p>
+<div class="fig"><div class="two">
+<div class="card"><h4>What the supplier has</h4><p class="raw">PERC. VISS. 18V + 2 BAT<br>ref PV-18 ...... 17 850 TTC</p><p class="cap">One line in a PDF. No photo, no category, price with tax.</p></div>
+<div class="card"><h4>What the marketplace needs</h4><dl><div><dt>Name</dt><dd>Cordless drill driver 18V, two batteries</dd></div><div><dt>Category</dt><dd>Tools, Power tools, Drills</dd></div><div><dt>Price</dt><dd>15,000 DZD before tax</dd></div><div><dt>Reference</dt><dd>PV-18</dd></div><div><dt>Photo</dt><dd>Found from the brand and reference</dd></div></dl></div>
+</div></div>
+<p class="cap">An invented example. With 19% VAT, 17,850 with tax is 15,000 before tax.</p>
+</section>
 
-  <div class="cs-body">
-    <h2 class="rv">Goal</h2>
-    <p class="rv">Get a new supplier from sign-up to a sellable catalogue without making them retype it.</p>
+<section class="ch" id="how">
+<h2>A person starts it, AI does the typing, a person signs it off</h2>
+<p>We first ran the import for a group of 21 suppliers. Then it became a five-step tool in the admin dashboard, so the team could use it for any supplier.</p>
+<div class="fig"><h3>From file to listings</h3>
+<ol class="path">
+<li><b>Choose the source</b><span>A PDF, an Excel file, the supplier’s website, or their store on Ouedkniss, a large Algerian classifieds site.</span></li>
+<li><b>Choose the supplier</b><span>One import belongs to one supplier. The products it creates are theirs, and only their catalogue is checked for duplicates.</span></li>
+<li><b>Answer two questions</b><span>Do these prices include tax? What should happen with the photos: keep them, clean them up, or search for missing ones?</span></li>
+<li class="ai"><b>AI reads the catalogue</b><span>It writes the names and descriptions, picks a category, separates sizes and colours, converts prices and prepares photos. This runs in the background, so nobody has to wait in front of the screen.</span></li>
+<li class="done"><b>Review and publish</b><span>The team corrects the list and presses “Approve and publish”. Until then, nothing exists in the catalogue.</span></li>
+</ol></div>
+<p class="cap">Step 4, in pink, is the only one done by AI.</p>
+</section>
 
-    <h2 class="rv">What suppliers needed</h2>
-    <p class="rv">Suppliers already have a catalogue, but in whatever form suits them: a PDF they send to clients, an Excel sheet, or their own website. Products often lack details like descriptions or specifications, and many have no photo at all. Retyping everything into our template was the step that slowed onboarding.</p>
+<section class="ch" id="review">
+<h2>The hard part was deciding what AI should not decide</h2>
+<p>Reading a PDF is a technical problem. The product question is what to do when the result is uncertain. Checking 3,000 products one by one would bring back the manual work, and checking none would put mistakes in front of buyers.</p>
+<p>So every product gets a status, and people only spend time on the ones that need them.</p>
+<div class="fig"><h3>What happens to each product</h3>
+<div class="pick" data-label="Product status">
+<section class="pane" data-tab="Ready"><h4>Everything is there</h4><p>The product has a name, a category and a price, and it isn’t a copy of another one. It will be published with no work. A quick look is enough.</p></section>
+<section class="pane" data-tab="Missing information"><h4>The catalogue doesn’t say</h4><p>AI can write a description from what it knows about a product. It should not invent a price. When the name or price isn’t in the source, the field is left empty and highlighted, and a person types it in.</p><p class="cap">A wrong description is annoying. A wrong price is an order someone has to cancel.</p></section>
+<section class="pane" data-tab="Duplicate"><h4>The supplier already sells this</h4><p>Suppliers send new versions of the same catalogue, so the same product comes back with a new price or a slightly different title. The screen shows both versions side by side and asks:</p>
+<ul class="list"><li><strong>Keep the existing product</strong> and ignore the new line.</li><li><strong>Update it</strong> with the new information.</li></ul><p>We added the second option for a simple reason. If a price change created a new listing, the old one would lose its place, along with any reviews it had earned.</p></section>
+</div></div>
+</section>
 
-    <h2 class="rv">How it works</h2>
-    <div class="figure rv">
-      <div class="flow">
-        <div class="c"><span>PDF catalogue</span><span>Excel sheet</span><span>Supplier website</span></div>
-        <div class="arr" aria-hidden="true">&rarr;</div>
-        <div class="c"><span class="hub">AI enrichment</span></div>
-        <div class="arr" aria-hidden="true">&rarr;</div>
-        <div class="c"><span>Missing fields generated from the data we have</span><span>Missing images generated or found online by SKU and reference</span><span>Product ready to publish</span></div>
-      </div>
-    </div>
-    <p class="caption rv">The import flow, from the supplier's file to a complete product listing.</p>
+<section class="ch" id="decisions">
+<h2>Four decisions, and what each one cost</h2>
+<div class="dec"><h3>Ask for a template, or accept what they have?</h3><div><p><strong>Accept what they have.</strong> A clean template is far easier to build for. It also hands the work back to the supplier, which is exactly what was slowing them down.</p><p><strong>The cost</strong> Several messy sources to read instead of one tidy one, and each fails in its own way.</p></div></div>
+<div class="dec"><h3>Reject incomplete products, or fill the gaps?</h3><div><p><strong>Fill what can be worked out</strong>, such as a description or a category, and flag what can’t. A nearly complete listing gets finished. An empty form often doesn’t.</p><p><strong>The cost</strong> AI can be wrong, so the review step has to stay, even when it slows things down.</p></div></div>
+<div class="dec"><h3>What if there is no photo?</h3><div><p><strong>Look for one, then create one.</strong> The import uses the brand, reference and name to find the right photo, or generates one when there is nothing to find.</p><p><strong>The cost</strong> A found or generated photo may not match the exact product. That is one more reason a person looks before publishing.</p></div></div>
+<div class="dec"><h3>What if it stops halfway?</h3><div><p><strong>Continue, never restart.</strong> Large catalogues take time, and outside services have limits. Progress is saved piece by piece, so a paused import picks up where it stopped. A page that keeps failing is skipped and noted.</p><p><strong>The cost</strong> More states to design and explain than a simple “done” or “failed”.</p></div></div>
+</section>
 
-    <h2 class="rv">Decisions and trade-offs</h2>
-    <ul class="decisions rv">
-      <li><b>Accept the formats suppliers already use</b><span>A PDF catalogue, an Excel sheet or a link to their website. No new template to fill in.</span><span class="cost">Three messy inputs to parse instead of one clean template, which is harder to build and to keep accurate.</span></li>
-      <li><b>Fill the gaps instead of rejecting incomplete data</b><span>When a product is missing information, AI generates it from the data that is available.</span><span class="cost">Generated details can be wrong. We accepted that risk because a near-complete listing the supplier can correct beats an empty one they never finish.</span></li>
-      <li><b>Solve missing photos with the SKU</b><span>If a product has no image, the system finds one online or generates it, using the SKU and product reference.</span><span class="cost">A found or generated image may not match the exact product. For a marketplace, a close image is still better than a product with no photo.</span></li>
-    </ul>
+<section class="ch" id="result">
+<h2>One week, 21 suppliers, 3,083 products</h2>
+<p>The first wave ran at the end of August 2026. Out of every 100 products it created, 76 could be sold as they were.</p>
+<div class="fig"><div class="hundred" role="img" aria-label="76 squares out of 100 are filled"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="legend"><span class="on">76% ready to sell, with no manual entry</span><span>24% still needed a person</span></div></div>
+<p style="margin-top:22px">I find the 24% as useful as the 76%. It is the list of what to improve next, and it shows the review step is doing its job: those products were stopped, not published with holes in them.</p>
+</section>
 
-    <h2 class="rv">Result</h2>
-    <p class="rv">Shipped in 2026 and available to Okadoo's suppliers. In the first week, 3,083 products were created for 21 suppliers, and 76% of them were ready to sell. A supplier can now go from the catalogue they already have to listings ready to publish, without a new template to fill in.</p>
-
-    <h2 class="rv">What I'd do differently</h2>
-    <p class="rv">I'd define the success metrics before launch, not after. Next I'd track three things: time from supplier sign-up to first published product, how often suppliers edit AI-filled fields, and the share of images found online versus generated.</p>
-
-    <a class="next-cs rv" href="billing.html"><div><span>Next case study</span><b>Automatic B2B billing, exchanges and refunds</b></div><span aria-hidden="true">&rarr;</span></a>
-  </div>
+<section class="ch" id="learned">
+<h2>What I would do differently</h2>
+<p>I would agree on the success measures before launch. “Ready to sell” was a good one, but it says nothing about speed or quality after the import. I would follow three more:</p>
+<ul class="list">
+<li><strong>Time from sign-up to first product online.</strong> This is the problem we set out to solve, so it should be the main number.</li>
+<li><strong>How often people correct what AI wrote.</strong> Many corrections on one field means AI shouldn’t be filling it.</li>
+<li><strong>Where photos come from:</strong> the supplier, the web, or generated. Each carries a different risk of being wrong.</li>
+</ul>
+<p class="note">Okadoo’s screens are not public, so the figures here are drawn for this page. I’m happy to walk through the details in an interview.</p>
+</section>
+<a class="next-cs" href="billing.html"><div><span>Next case study</span><b>Five documents for one order</b></div></a>
+</div>
+</div>
 </article>
 </main>
 
